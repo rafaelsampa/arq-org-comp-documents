@@ -15,7 +15,7 @@ O site é publicado pelo GitHub Pages a partir da pasta `src/` a cada push na `m
 | --- | --- |
 | `src/index.html` | Página inicial com a lista de materiais |
 | `src/mips-do-zero.html` | **01.** Registradores, formatos de instrução, tradução de C para MIPS, pilha e exercícios |
-| `src/caminho-de-dados.html` | **02.** Circuitos interativos do monociclo, do multiciclo e do pipeline (circuito final do slide 45, com chaves para tirar a UA, tirar a UDC ou voltar o desvio para o MEM), sinais de controle, animação ciclo a ciclo ou estágio por estágio e simulador de programa |
+| `src/caminho-de-dados.html` | **02.** Circuitos interativos do monociclo, do multiciclo e do pipeline (circuito final do slide 45), sinais de controle, animação ciclo a ciclo ou estágio por estágio e simulador de programa. No pipeline: condições do enunciado como o professor escreve (U.A. na execução ou não, U.D.C. sim ou não, desvio otimizado ou não, quais desvios ocorrem), NOPs por software inseridos onde precisa, resolução em escadinha no formato do quadro (`B+D≠EX+M+ER`, arcos de adiantamento), sinais de controle do ciclo N e o passo a passo do porquê de cada NOP, bolha e descarte. Inclui as questões do quadro de 03/12 |
 | `src/manual-mono-multi.html` | **03. Conteúdo extra.** Manual de monociclo e multiciclo, máquina de estados, exercícios resolvidos e autoteste |
 | `src/nav.js` | Menu lateral compartilhado entre as páginas |
 | `class-notes/` | Rascunhos das aulas |

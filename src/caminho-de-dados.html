@@ -398,6 +398,82 @@ svg.ua-off [data-ua],svg.udc-off [data-udc]{opacity:.16}
 .pnr.open .pnr-b{display:flex}
 .pnr .sigs{display:flex;flex-wrap:wrap;gap:5px}
 .pnr .sigs i{font-style:normal;font-size:10.5px;opacity:.8}
+.pexs{display:flex;flex-direction:column;gap:6px}
+.pexs .pex-g{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.pexs .pex-l{font:600 11.5px var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);min-width:118px}
+.pcond{display:flex;flex-direction:column;gap:7px;padding:10px 12px;border:1px solid var(--rule);border-radius:9px;background:var(--bg)}
+.pcond .pc-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.pcond .pc-k{font:600 13px var(--f-sans);min-width:150px}
+.pcond .pc-brs{display:flex;flex-direction:column;gap:4px;margin-left:160px}
+.pcond .pc-br{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.pcond .pc-br .mono{font:500 12.5px var(--f-mono);min-width:190px}
+.pcond .chip{padding:4px 10px;font-size:12.5px}
+.pcond .note{max-width:100ch}
+@media (max-width:700px){.pcond .pc-brs{margin-left:0}.pcond .pc-k{min-width:0;width:100%}}
+.pesc{padding:16px 14px 10px;display:flex;flex-direction:column;gap:10px}
+.pesc-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px}
+.pesc-cond{font:600 12.5px var(--f-mono);letter-spacing:.03em;color:var(--muted);text-transform:uppercase}
+.pesc-scroll{overflow-x:auto;padding-bottom:4px}
+.pesc-box{position:relative;display:inline-block;min-width:100%}
+.pesc-arcs{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.pesc-arcs path{fill:none;stroke-width:2;stroke-linecap:round}
+.pesc-arcs .f10{stroke:var(--data)}
+.pesc-arcs .f01{stroke:var(--ctrl)}
+.pesc-arcs .fbad{stroke:var(--faint);stroke-dasharray:4 3}
+.pesc-arcs circle.f10{fill:var(--data);stroke:none}
+.pesc-arcs circle.f01{fill:var(--ctrl);stroke:none}
+.pesc-arcs text{font:600 10px var(--f-mono);paint-order:stroke;stroke-width:3px;stroke-linejoin:round}
+.pesc-arcs text.f10{fill:var(--data);stroke:var(--panel)}
+.pesc-arcs text.f01{fill:var(--ctrl);stroke:var(--panel)}
+table.pesc-t{border-collapse:collapse;width:auto;font-family:var(--f-mono)}
+.pesc-t th,.pesc-t td{padding:0;border:0;background:none;text-align:center;white-space:nowrap}
+.pesc-t th.tk{font:600 10.5px var(--f-mono);color:var(--faint);cursor:pointer;height:22px;border-radius:5px}
+.pesc-t th.tk:hover{color:var(--ink)}
+.pesc-t th.tk.cur{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.pesc-t td.nn{font:600 12.5px var(--f-mono);text-align:right;padding-right:6px;color:var(--ink);position:sticky;left:0;z-index:2;background:var(--panel)}
+.pesc-t td.ins{font:400 11.5px var(--f-mono);text-align:left;color:var(--muted);padding-right:12px;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.pesc-t.noins td.ins,.pesc-t.noins th.ins{display:none}
+.pesc-t td.tk{min-width:24px;height:36px;font:600 13.5px var(--f-mono);color:var(--ink);padding:0 1px;cursor:pointer}
+.pesc-t td.tk.z{color:var(--muted);font-weight:500}
+.pesc-t td.tk.lead{background:linear-gradient(var(--line),var(--line)) center 62%/70% 1px no-repeat}
+.pesc-t td.sp{width:13px;min-width:13px;font:500 13px var(--f-mono);color:var(--muted)}
+.pesc-t td.sp.lead{background:linear-gradient(var(--line),var(--line)) center 62%/70% 1px no-repeat}
+.pesc-t td.tk.cur{background:var(--data-soft)}
+.pesc-t td.tk.cur.on{box-shadow:inset 0 0 0 1.5px var(--ink);border-radius:6px}
+.pesc-t tr.dis td.nn,.pesc-t tr.dis td.ins{color:var(--ctrl)}
+.pesc-t tr.nop td.nn{color:var(--muted)}
+.pesc-t svg.ne{display:block;margin:0 auto;overflow:visible}
+.pesc-t svg.ne line{stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
+.pesc-t svg.ne line.on10{stroke:var(--data);stroke-width:2.4}
+.pesc-t svg.ne line.on01{stroke:var(--ctrl);stroke-width:2.4}
+.pesc-cap{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--muted)}
+.pesc-cap strong{color:var(--ink);font-family:var(--f-mono)}
+.pesc-cap label{display:inline-flex;align-items:center;gap:5px}
+.pesc-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px}
+@media (max-width:900px){.pesc-two{grid-template-columns:1fr}}
+.pesc-sig,.pesc-why{border:1px solid var(--rule);border-radius:9px;padding:10px 12px;background:var(--bg)}
+.pesc-sig h3,.pesc-why h3{font:600 14px var(--f-sans);margin-bottom:6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pesc-sig h3 input{width:58px;font:600 13px var(--f-mono);padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)}
+.psg{display:grid;grid-template-columns:62px minmax(92px,auto) minmax(0,1fr);gap:4px 10px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--rule);font-size:13px}
+.psg:last-of-type{border-bottom:0}
+.psg .st{font:700 11.5px var(--f-mono);letter-spacing:.03em}
+.psg .who{font:600 12.5px var(--f-mono)}
+.psg .who.z{color:var(--muted)}
+.psg .vs{display:flex;flex-wrap:wrap;gap:4px 12px;font:500 12.5px var(--f-mono)}
+.psg .vs b{font-weight:700}
+.psg .vs .x{color:var(--faint)}
+.psg .vs .none{font-family:var(--f-sans);color:var(--muted)}
+.pesc-why ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px;font-size:13px}
+.pesc-why li .k{font:600 11px var(--f-mono);border-radius:4px;padding:1px 5px;margin-right:4px}
+.pesc-why li .k.nop{background:var(--rule);color:var(--ink)}
+.pesc-why li .k.bol{background:var(--write-soft);color:var(--write)}
+.pesc-why li .k.des{background:var(--ctrl-soft);color:var(--ctrl)}
+.pesc-why li .k.f10{background:var(--data-soft);color:var(--data)}
+.pesc-why li .k.f01{background:var(--ctrl-soft);color:var(--ctrl)}
+.pesc-why li .k.seg{background:color-mix(in srgb,var(--go) 12%,transparent);color:var(--go)}
+.pesc-help{display:flex;flex-direction:column;gap:6px;font-size:13.5px;max-width:110ch;padding:2px 4px 6px}
+details.pchart-wrap>summary{cursor:pointer;font:600 14px var(--f-sans);padding:2px 0}
+details.pchart-wrap:not([open]){padding-bottom:10px}
 @media (max-width:760px){.pnr-h{grid-template-columns:40px minmax(0,1fr)}.pnr .sm,.pnr .evs{grid-column:1/-1}.pnr .evs{justify-content:flex-start}.pnr-b{padding-left:12px}}
 .pchart-box{position:relative;width:max-content;min-width:100%}
 .pchart-arrows{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
@@ -581,21 +657,11 @@ svg.ua-off [data-ua],svg.udc-off [data-udc]{opacity:.16}
       <div class="pprog-head">
         <div>
           <h2>Programa no pipeline</h2>
-          <p class="sub">Uma instrução por linha, como nos slides. Tipo-R (add, sub, and, or, slt), lw, sw e beq, que são as linhas da tabela de controle do slide 27, e nop. Com o desvio no DI também aceita bne (NBranch, quadro de 17/11). O endereço no começo da linha é opcional (ex.: <span class="mono">40 beq $1, $3, 7</span>, como nos slides 41 e 46); sem ele, a primeira instrução fica no endereço 0.</p>
-        </div>
-        <div class="pmodes">
-          <div class="pmode col">
-            <span>Circuito final (slide 45 + quadro de 17/11)</span>
-            <label class="pchk" for="pipeFw"><input type="checkbox" id="pipeFw"><span>UA · unidade de adiantamento <span class="note">slides 34-36</span></span></label>
-            <label class="pchk" for="pipeHdu"><input type="checkbox" id="pipeHdu"><span>UDC · detecção de conflito do lw <span class="note">slides 37-40</span></span></label>
-            <div class="pchk"><span>Desvio decidido no</span>
-              <div class="chips" id="pipeBr" role="group" aria-label="Estágio do desvio"><button type="button" class="chip" data-br="di" aria-pressed="true">DI (final)</button><button type="button" class="chip" data-br="mem" aria-pressed="false">MEM (slide 28)</button></div>
-            </div>
-            <p class="note" id="pipeModeNote"></p>
-          </div>
+          <p class="sub">Uma instrução por linha, com rótulos (<span class="mono">L1:</span>). Aceita tipo-R (add, sub, and, or, slt), tipo-I (addi, andi, ori, slti, lui), lw, sw, beq, bne, j e nop. As instruções são numeradas na ordem do código (1, 2, 3...), como o professor numera no quadro. O endereço no começo da linha é opcional (ex.: <span class="mono">40 beq $1, $3, 7</span>, slides 41 e 46).</p>
         </div>
       </div>
-      <div class="chips" id="pipeChips"></div>
+      <div class="pexs" id="pipeChips"></div>
+      <div class="pcond" id="pipeCond"></div>
       <div class="prog">
         <label for="pipeCode" class="note">Programa<textarea id="pipeCode" spellcheck="false">lw  $10, 20($1)
 sub $11, $2, $3
@@ -617,19 +683,42 @@ $9 = 2</textarea></label>
       </div>
       <p class="err" id="pipeErr" hidden></p>
     </div>
+    <div class="card pesc" id="pipeEsc">
+      <div class="pesc-head">
+        <h2>Resolução como no quadro</h2>
+        <p class="pesc-cond" id="pescCond"></p>
+      </div>
+      <div class="pesc-scroll"><div class="pesc-box"><table id="pescTbl" class="pesc-t"></table><svg id="pescArcs" class="pesc-arcs" aria-hidden="true"></svg></div></div>
+      <div class="pesc-cap" id="pescCap"></div>
+      <div class="pesc-two">
+        <div class="pesc-sig" id="pescSig"></div>
+        <div class="pesc-why" id="pescWhy"></div>
+      </div>
+      <details class="howto">
+        <summary>Como ler a notação do professor</summary>
+        <div class="pesc-help">
+          <p><b>Uma linha por instrução, um bloco por ciclo.</b> Cada linha começa um ciclo depois da anterior (a escadinha). B = busca, D = decodificação, EX = execução, M = memória, ER = escrita no registrador. Os números em cima são os ciclos; clique num deles para ver os sinais daquele ciclo (como o <span class="mono">16°</span> que ele circulou).</p>
+          <p><b>Cada "+" é um registrador de pipeline.</b> B+D = BI/DI, EX+M = EX/MEM, M+ER = MEM/ER.</p>
+          <p><b>O "≠" entre D e EX não é "diferente".</b> São os dois barramentos que saem do banco de registradores (traço de cima = dado lido 1 = Rs, traço de baixo = dado lido 2 = Rt) passando pelo DI/EX, que é o risco no meio, a caminho da ULA. Só aparece em instrução que segue até o fim; descartada não tem.</p>
+          <p><b>Arco de adiantamento.</b> Sai do "+" de quem produz e desce até um dos traços do "≠" de quem usa. Azul, saindo de EX+M: Adianta = 10 (EX/MEM). Vermelho, saindo de M+ER: Adianta = 01 (MEM/ER). Chegando no traço de cima: Adianta.A (Rs). No de baixo: Adianta.B (Rt). Como o EX de quem usa cai no mesmo ciclo do M (ou do ER) de quem produz, o arco é sempre vertical.</p>
+          <p><b>Zeros.</b> <span class="mono">0+0+0+0+0</span> = NOP posto por software (o compilador, ou você na prova). <span class="mono">B+0+0+0+0</span> = instrução buscada e descartada pelo desvio otimizado ou pelo j (Elimina.BI). Com o desvio no MEM, as descartadas viram 0 a partir do estágio em que estavam (no quadro ele abreviou para <span class="mono">B+D+EX+0</span> e <span class="mono">B+D+0</span>).</p>
+          <p><b>Bolha por hardware (U.D.C.).</b> Não ganha linha própria: quem para repete o estágio, <span class="mono">B+D+D≠EX+M+ER</span>, e a de trás repete a busca, <span class="mono">B+B+D...</span> (quadro de 17/11).</p>
+        </div>
+      </details>
+    </div>
     <div class="card diagram">
       <div class="ctrlbar">
         <div class="stepper"><span class="slbl">Ciclo</span><div class="pills" id="pipeSteps"></div><span class="kbd"><kbd>←</kbd> <kbd>→</kbd> trocam o ciclo</span></div>
       </div>
       <div class="scroll"><svg id="svgPipe" viewBox="0 0 1290 716" role="img" aria-label="Caminho de dados pipeline"></svg></div>
       <div class="pnow" id="pipeExplain"></div>
-      <div class="pchart-wrap">
-        <h3>Diagrama de ciclos</h3>
+      <details class="pchart-wrap" id="pchartDet">
+        <summary>Diagrama de ciclos no formato dos slides (CC1, CC2...)</summary>
         <p class="note">Como nos slides 23, 31 e 38: uma linha por instrução, uma coluna por ciclo, cada instrução com a mesma cor que ela tem no circuito. Clique numa coluna para ver aquele ciclo. Seta verde: valor adiantado, de quem produz para quem usa. Seta vermelha tracejada: lê valor velho ou errado.</p>
         <label class="opt"><input type="checkbox" id="pipeArrowsOn" checked> setas de dependência</label>
         <div class="tbl-wrap"><div class="pchart-box"><table id="pipeChart" class="pchart"></table><svg id="pipeArrows" class="pchart-arrows" aria-hidden="true"></svg></div></div>
         <div class="tline-cap" id="pipeTcap"></div>
-      </div>
+      </details>
       <details class="howto">
         <summary>Legenda e como ler o diagrama</summary>
         <div class="legend">
@@ -770,7 +859,7 @@ FIM:</textarea>
       <li><b>andi / ori.</b> O diagrama dele só tem extensão de sinal, então usei extensão de sinal. No MIPS real elas estendem com zeros.</li>
       <li><b>Tempos no monociclo.</b> J = só M e BEQ = M + R + ULA seguem o exemplo do slide (DvI = 2, DvC = 5). Somadores e muxes contam 0 ns, como nas provas.</li>
       <li><b>Pipeline: ALUOp.</b> Mostrei com 3 bits (000, 001, 010) para ficar igual ao monociclo. O slide 27 usa 2 bits (ALUOp1, ALUOp0): 10, 00, 00, 01.</li>
-      <li><b>Pipeline: o que não implementei.</b> Exceções (slides 50-51): o desenho não mostra onde o 4000 0040 entra no PC nem como EPC e Causa se ligam. UA na decodificação (desenho 3 do colega): a estrutura aparece, mas não as condições de quando adiantar. Predição de 2 bits e desvio retardado (slides 47-49). j e tipo-I no pipeline, que não estão na tabela do slide 27, e bne com o desvio no MEM.</li>
+      <li><b>Pipeline: o que não implementei.</b> Exceções (slides 50-51): o desenho não mostra onde o 4000 0040 entra no PC nem como EPC e Causa se ligam. UA na decodificação (desenho 3 do colega): a estrutura aparece, mas não as condições de quando adiantar. Predição de 2 bits e desvio retardado (slides 47-49).</li>
       <li><b>Pipeline: posição do ALUSrc.</b> Os slides 36 e 40 omitem o mux do ALUSrc. Pus ele depois do mux do Adianta.B, como no desenho "UA na execução" do colega; o dado do sw sai depois do mux de adiantamento, também como no desenho.</li>
       <li><b>Pipeline: Adianta = 00.</b> Os slides só dão 10 (do EX/MEM) e 01 (do MEM/ER). O 00 para o valor que vem do banco é dedução.</li>
       <li><b>Pipeline: slide 35.</b> A condição está truncada (falta um operador entre as duas comparações). Segui o texto: quando EX/MEM e MEM/ER batem ao mesmo tempo, vence o EX/MEM, o mais recente.</li>
@@ -780,6 +869,11 @@ FIM:</textarea>
       <li><b>Pipeline: circuito único.</b> A aba mostra sempre o circuito final (slide 45 + quadro). Tirar a UA deixa os muxes antes da ULA travados em 00; no slide 28 esses muxes nem existem, mas o resultado é o mesmo. Tirar a UDC deixa o mux depois da U.C. sempre no 1 e PCWrite = IF/IDWrite = 1. Sem a UDC, a UA entrega o que está no EX/MEM quando o lw está no MEM, que é o endereço e não o dado; é o problema do slide 37.</li>
       <li><b>Pipeline: descarte no desvio no MEM.</b> O slide 28 não desenha o hardware que zera BI, DI e EX; o slide 42 só diz que essas instruções são eliminadas. O simulador descarta, mas o desenho não tem essas linhas.</li>
       <li><b>Pipeline: nop.</b> Tratei nop como uma instrução com todos os sinais = 0, igual à bolha.</li>
+      <li><b>Pipeline: NOPs automáticos (quadro de 03/12).</b> Regras que reproduzem as duas resoluções do quadro: sem U.A., o D de quem lê tem que cair no ciclo do ER de quem escreve (2 NOPs para a vizinha, 1 com uma no meio); desvio otimizado sempre lê do banco, mesmo com U.A. na execução, porque o adiantamento só chega na ULA; lw sem U.D.C., o EX de quem usa tem que cair no ER do lw (1 NOP). A questão 1 dá 21 ciclos e a 2 dá 26, iguais ao quadro.</li>
+      <li><b>Pipeline: j.</b> Decidido no D com DVI = 1 e 1 descarte (B+0+0+0+0), como no quadro de 03/12, também no modo não otimizado. O circuito não desenha o caminho do j (concatenação com PC + 4 e o mux), porque nenhum slide do pipeline mostra. Sinais do j copiados da tabela do monociclo.</li>
+      <li><b>Pipeline: descarte com o desvio no M.</b> No quadro ele escreveu <span class="mono">B+D+EX+0</span> e <span class="mono">B+D+0</span>; a escadinha completa com 0 até o ER (<span class="mono">B+D+EX+0+0</span>) para alinhar os ciclos. O bne no M (NBranch · ¬Zero) é dedução: o slide 28 só tem o beq.</li>
+      <li><b>Pipeline: "≠" na escadinha.</b> Leitura do quadro de 03/12: os dois traços são os barramentos Rs (cima) e Rt (baixo) passando pelo DI/EX. Ele não desenhou "≠" em instrução descartada, então a escadinha também não desenha.</li>
+      <li><b>Pipeline: tipo-I.</b> addi, andi, ori, slti e lui com os sinais da tabela do monociclo (ALUOp 000 no addi; andi, ori, slti e lui com códigos livres). Os slides do pipeline só trazem tipo-R, lw, sw e beq.</li>
       <li><b>a1, a2, b1… c3.</b> A posição desses rótulos muda de prova para prova. A tabela de bits mostra cada fio pelo nome do diagrama; confira no desenho da questão qual fio é qual letra.</li>
     </ul>
   </section>
@@ -2083,16 +2177,32 @@ const PSIG = {
   NOP: { RegDst:"0", ALUOp:"000", ALUSrc:"0", Branch:"0", MemRead:"0", MemWrite:"0", RegWrite:"0", MemToReg:"0" },
   BUB: { RegDst:"0", ALUOp:"000", ALUSrc:"0", Branch:"0", MemRead:"0", MemWrite:"0", RegWrite:"0", MemToReg:"0" }
 };
-for (const k in PSIG) PSIG[k].NBranch = "0";
+for (const k in PSIG) { PSIG[k].NBranch = "0"; PSIG[k].DVI = "0"; }
 PSIG.BNE = Object.assign({}, PSIG.BEQ, { Branch: "0", NBranch: "1" });
+["ADDI", "ANDI", "ORI", "SLTI", "LUI", "J"].forEach(k => {
+  const m = msig(k), o = {};
+  PSIG_COLS.concat(["NBranch", "DVI"]).forEach(c => { o[c] = m[c]; });
+  PSIG[k] = o;
+});
 const PSTG = [["IF","BI"],["ID","DI"],["EX","EX"],["MEM","MEM"],["WB","ER"]];
 const PFINAL = { fw: true, hdu: true, br: "di" };
-const PEX = [
+const Q0312 = "addi $4, $5, 4\nsw   $4, 8($5)\nbeq  $5, $4, L2\nlw   $4, 0($5)\nL2: j L1\nlw   $4, 8($5)\nL1: add $5, $4, $4\nbeq  $5, $4, L3\nsw   $4, 8($5)\nL3: bne $5, $4, L4\nlw   $5, 4($4)\nL4: add $5, $4, $5\n";
+const PEXQ = [
+  { n: "03/12 · questão 1", g: "q", m: { fw: true, hdu: false, br: "di", nops: true }, rule: "all", cyc: 19,
+    code: Q0312 + "or   $4, $4, $5\nsw   $5, 8($4)", regs: "$4 = 3\n$5 = 7", mem: "" },
+  { n: "03/12 · questão 1 (or $5, antes da troca)", g: "q", m: { fw: true, hdu: false, br: "di", nops: true }, rule: "all", cyc: 19,
+    code: Q0312 + "or   $5, $4, $5\nsw   $5, 8($4)", regs: "$4 = 3\n$5 = 7", mem: "" },
+  { n: "03/12 · questão 2", g: "q", m: { fw: false, hdu: false, br: "di", nops: true }, rule: "each", force: { 3: true, 8: false, 10: true }, cyc: 16,
+    code: Q0312 + "or   $5, $4, $5\nsw   $5, 8($4)", regs: "$4 = 3\n$5 = 7", mem: "" },
+  { n: "03/12 · beq não otimizado", g: "q", m: { fw: true, hdu: true, br: "mem", nops: true }, rule: "all",
+    code: "beq $5, $4, L1\nlw  $5, 4($4)\nadd $5, $8, $5\nL1:", regs: "$4 = 3\n$5 = 7\n$8 = 1", mem: "" }
+];
+const PEX = PEXQ.concat([
   { n: "Slide 29 · sem conflito", m: PFINAL, code: "lw  $10, 20($1)\nsub $11, $2, $3\nand $12, $4, $5\nor  $13, $6, $7\nadd $14, $8, $9", regs: "$1 = 0\n$2 = 9\n$3 = 4\n$4 = 12\n$5 = 10\n$6 = 3\n$7 = 5\n$8 = 8\n$9 = 2", mem: "20: 7" },
-  { n: "Slide 31 · sem UA", m: { fw: false, hdu: true, br: "di" }, code: "sub $2, $1, $3\nand $12, $2, $5\nor  $13, $6, $2\nadd $14, $2, $2\nsw  $15, 100($2)", regs: "$1 = 10\n$2 = 10\n$3 = 30\n$5 = 7\n$6 = 3\n$15 = 99", mem: "" },
+  { n: "Slide 31 · sem UA", m: { fw: false, hdu: true, br: "di", nops: false }, code: "sub $2, $1, $3\nand $12, $2, $5\nor  $13, $6, $2\nadd $14, $2, $2\nsw  $15, 100($2)", regs: "$1 = 10\n$2 = 10\n$3 = 30\n$5 = 7\n$6 = 3\n$15 = 99", mem: "" },
   { n: "Slide 33 · com UA", m: PFINAL, code: "sub $2, $1, $3\nand $12, $2, $5\nor  $13, $6, $2\nadd $14, $2, $2\nsw  $15, 100($2)", regs: "$1 = 10\n$2 = 10\n$3 = 30\n$5 = 7\n$6 = 3\n$15 = 99", mem: "" },
   { n: "Slide 35 · três add no $1", m: PFINAL, code: "add $1, $1, $2\nadd $1, $1, $3\nadd $1, $1, $4", regs: "$1 = 1\n$2 = 2\n$3 = 3\n$4 = 4", mem: "" },
-  { n: "Slide 37 · lw sem UDC", m: { fw: true, hdu: false, br: "di" }, code: "lw  $2, 20($1)\nand $4, $2, $5\nor  $8, $2, $6\nadd $9, $4, $2\nslt $1, $6, $7", regs: "$1 = 0\n$5 = 12\n$6 = 3\n$7 = 5", mem: "20: 6" },
+  { n: "Slide 37 · lw sem UDC", m: { fw: true, hdu: false, br: "di", nops: false }, code: "lw  $2, 20($1)\nand $4, $2, $5\nor  $8, $2, $6\nadd $9, $4, $2\nslt $1, $6, $7", regs: "$1 = 0\n$5 = 12\n$6 = 3\n$7 = 5", mem: "20: 6" },
   { n: "Slide 38 · lw e bolha", m: PFINAL, code: "lw  $2, 20($1)\nand $4, $2, $5\nor  $8, $2, $6\nadd $9, $4, $2\nslt $1, $6, $7", regs: "$1 = 0\n$5 = 12\n$6 = 3\n$7 = 5", mem: "20: 6" },
   { n: "Slide 16 · antes de reordenar", m: PFINAL, code: "lw $t0, 0($t1)\nlw $t2, 4($t1)\nsw $t2, 0($t1)\nsw $t0, 4($t1)", regs: "$t1 = 100", mem: "100: 1\n104: 2" },
   { n: "Slide 16 · reordenado", m: PFINAL, code: "lw $t0, 0($t1)\nlw $t2, 4($t1)\nsw $t0, 4($t1)\nsw $t2, 0($t1)", regs: "$t1 = 100", mem: "100: 1\n104: 2" },
@@ -2102,7 +2212,7 @@ const PEX = [
   { n: "Quadro 17/11 · nop por software", m: { fw: true, hdu: false, br: "di" }, code: "lw  $t0, 8($s0)\nnop\nadd $t2, $t1, $t0", regs: "$s0 = 100\n$t1 = 2", mem: "108: 5" },
   { n: "Quadro 17/11 · bolha por hardware", m: PFINAL, code: "lw  $t0, 8($s0)\nadd $t2, $t1, $t0\nor  $t3, $t4, $t5", regs: "$s0 = 100\n$t1 = 2\n$t4 = 12\n$t5 = 3", mem: "108: 5" },
   { n: "Desenho UA · add e beq", m: { fw: true, hdu: true, br: "mem" }, code: "add $t0, $t1, $t2\nbeq $t0, $s0, 5", regs: "$t1 = 3\n$t2 = 4\n$s0 = 7", mem: "" }
-];
+]);
 Object.assign(PW, {
   pc4_di:[[225,190],[424,190]], ext_di:[[403,490],[403,236]], sh_di:[[416,226],[424,226]],
   bt_di:[[452,207],[470,207],[470,36],[4,36],[4,240],[20,240]],
@@ -2122,8 +2232,8 @@ const PW_BR = {
 };
 PDOTS.push([403,490,"ext_di","","di"], [430,300,"cmp_a","","di"], [430,408,"cmp_b","","di"], [220,43,"c_ifflush","","di"], [448,267,"cmp_n","","di"]);
 PDOTS.forEach(d => { if (d[2] === "sh_in") d[4] = "mem"; });
-const PIPE = { fw: true, hdu: true, br: "di", seq: true };
-let PSIM = null;
+const PIPE = { fw: true, hdu: true, br: "di", seq: true, nops: true, rule: "val", force: {} };
+let PSIM = null, PPROG = null;
 
 const DP = makeDiagram(document.getElementById("svgPipe"));
 (function buildPipe() {
@@ -2311,11 +2421,16 @@ function parsePipe(text) {
       addr = explicit;
     }
     pending.forEach(l => { labels[l.toLowerCase()] = addr; });
-    items.push({ src: s, line: li + 1, addr, labels: pending, explicit: explicit !== null });
+    items.push({ src: s, line: li + 1, addr, labels: pending, explicit: explicit !== null, n: items.length + 1 });
     pending = [];
     addr += 4;
   });
   pending.forEach(l => { labels[l.toLowerCase()] = addr; });
+  let num = 0;
+  items.forEach(it => {
+    it.n = 0;
+    if (it.src.trim().toLowerCase() !== "nop") { num++; it.n = num; }
+  });
   const seen = {};
   items.forEach(it => {
     if (seen[it.addr]) errs.push("linha " + it.line + ": endereço " + it.addr + " repetido");
@@ -2331,9 +2446,14 @@ function parsePipe(text) {
         canon = mn + " " + args[0] + ", " + args[1] + ", " + ((labels[args[2]] - (it.addr + 4)) / 4);
         it.target = args[2].toUpperCase();
       }
+      if (mn === "j" && args.length === 1 && !/^-?(0x[0-9a-f]+|\d+)$/.test(args[0])) {
+        if (!(args[0] in labels)) throw new Error("rótulo não encontrado: " + args[0]);
+        canon = "j " + labels[args[0]];
+        it.target = args[0].toUpperCase();
+      }
       const p = parse(canon);
-      if (p.cls === "BNE" && PIPE.br !== "di") throw new Error("bne só com o desvio no DI: o NBranch aparece no quadro de 17/11, mas o slide 28 (desvio no MEM) só tem o beq");
-      if (p.cls !== "R" && p.cls !== "LW" && p.cls !== "SW" && p.cls !== "BEQ" && p.cls !== "BNE") throw new Error(p.mn + " não está na tabela de controle do pipeline (slide 27 tem só tipo-R, lw, sw e beq; o bne vem do quadro de 17/11)");
+      const okCls = { R: 1, LW: 1, SW: 1, BEQ: 1, BNE: 1, J: 1, ADDI: 1, ANDI: 1, ORI: 1, SLTI: 1, LUI: 1 };
+      if (!okCls[p.cls]) throw new Error(p.mn + " não está no pipeline (lb e sb não aparecem nos slides do pipeline)");
       it.p = p;
     } catch (e) { errs.push("linha " + it.line + ": " + e.message); }
   });
@@ -2343,18 +2463,36 @@ function pInst(it, uid) {
   const p = it.p;
   let name = it.src.replace(/\s+/g, " ").replace(/\s*,\s*/g, ", ");
   if (it.explicit) name = it.addr + " " + name;
-  if (p.cls === "BNE") return { uid, it, p, cls: "BEQ", ne: true, addr: it.addr, sig: PSIG.BNE, rows: {}, name, bub: false };
-  return { uid, it, p, cls: p.cls, addr: it.addr, sig: PSIG[p.cls], rows: {}, name, bub: false };
+  const o = { uid, it, p, cls: p.cls, addr: it.addr, sig: PSIG[p.cls], rows: {}, name, bub: false, n: it.n };
+  if (p.cls === "BNE") { o.cls = "BEQ"; o.ne = true; }
+  if (group(p.cls) === "I") o.cls = "I";
+  return o;
 }
-function pBubble(uid, why) { return { uid, cls: "BUB", sig: PSIG.BUB, rows: {}, name: "bolha", bub: true, why, p: { rs: 0, rt: 0, rd: 0, imm: 0, funct: 0, word: 0, sym: "" } }; }
+const PNOP_P = { mn: "nop", cls: "NOP", op: 0, rs: 0, rt: 0, rd: 0, funct: 0, imm: 0, word: 0, sym: "" };
+function pBubble(uid, why, of) { return { uid, cls: "BUB", sig: PSIG.BUB, rows: {}, name: "bolha", bub: true, why, of, p: { rs: 0, rt: 0, rd: 0, imm: 0, funct: 0, word: 0, sym: "" } }; }
+function pNop(uid, forI, why) { return { uid, cls: "NOP", sig: PSIG.NOP, rows: {}, name: "nop", bub: false, auto: true, forI, why, p: PNOP_P }; }
 function pReads(i) {
-  if (!i || i.bub || i.cls === "NOP") return [];
-  if (i.cls === "LW") return [i.p.rs];
+  if (!i || i.bub || i.cls === "NOP" || i.cls === "J") return [];
+  if (i.cls === "LW" || i.cls === "I") return [i.p.rs];
   return [i.p.rs, i.p.rt];
+}
+function pDestOf(i) {
+  if (!i || i.bub) return 0;
+  if (i.cls === "R") return i.p.rd;
+  if (i.cls === "LW" || i.cls === "I") return i.p.rt;
+  return 0;
 }
 function pAlu(i, a, b) {
   if (i.cls === "LW" || i.cls === "SW") return (a + b) >>> 0;
   if (i.cls === "BEQ") return (a - b) >>> 0;
+  if (i.cls === "I") {
+    const k = i.p.cls;
+    if (k === "ANDI") return (a & b) >>> 0;
+    if (k === "ORI") return (a | b) >>> 0;
+    if (k === "LUI") return (b << 16) >>> 0;
+    if (k === "SLTI") { if ((a | 0) < (b | 0)) return 1; return 0; }
+    return (a + b) >>> 0;
+  }
   const f = i.p.funct;
   if (f === 32) return (a + b) >>> 0;
   if (f === 34) return (a - b) >>> 0;
@@ -2363,7 +2501,30 @@ function pAlu(i, a, b) {
   if ((a | 0) < (b | 0)) return 1;
   return 0;
 }
+function pForced(B) {
+  if (PIPE.rule === "all") return true;
+  if (PIPE.rule === "none") return false;
+  if (PIPE.rule === "each") {
+    const f = PIPE.force[B.n];
+    if (f === true || f === false) return f;
+  }
+  return null;
+}
+function pDecide(B, zv) {
+  let tk = zv === 1;
+  if (B.ne) tk = zv === 0;
+  const f = pForced(B);
+  B.forced = f !== null;
+  if (B.forced) {
+    tk = f;
+    if (B.ne) { zv = 1; if (f) zv = 0; }
+    else { zv = 0; if (f) zv = 1; }
+  }
+  B.zero = zv;
+  B.taken = tk;
+}
 function simPipe(prog, fw, br, hdu) {
+  const nops = PIPE.nops;
   const R = new Array(32).fill(0);
   const ri = parseKV(document.getElementById("pipeRegs").value, k => regOf(k));
   for (const k in ri) R[k] = ri[k];
@@ -2378,6 +2539,25 @@ function simPipe(prog, fw, br, hdu) {
   let hold = null, uid = 0, capped = false;
   const cycles = [], insts = [];
   function sx(v) { if (v & 0x8000) return (v | 0xFFFF0000) >>> 0; return v; }
+  function needNops(C, c, t) {
+    const reads = pReads(C).filter(r => r !== 0);
+    if (!reads.length) return null;
+    const brdi = br === "di" && C.cls === "BEQ";
+    let best = null;
+    [["ID", 1], ["EX", 2], ["MEM", 3], ["WB", 4]].forEach(([k, si]) => {
+      const P = c[k];
+      if (!P || P.bub || P.cls === "NOP" || P.sig.RegWrite !== "1") return;
+      const d = pDestOf(P);
+      if (!d || reads.indexOf(d) < 0) return;
+      const er = t + 4 - si;
+      let n = 0, rule = "";
+      if (brdi) { n = er - (t + 1); rule = "brdi"; }
+      else if (!fw) { n = er - (t + 1); rule = "noua"; }
+      else if (P.cls === "LW" && !hdu) { n = er - (t + 2); rule = "lw"; }
+      if (n > 0 && (!best || n > best.n)) best = { n, P, reg: d, rule, er };
+    });
+    return best;
+  }
   for (let t = 1; ; t++) {
     if (t > 200) { capped = true; break; }
     let IFi = hold;
@@ -2385,7 +2565,7 @@ function simPipe(prog, fw, br, hdu) {
       const it = byAddr[pc];
       if (it && it.p) { IFi = pInst(it, uid++); insts.push(IFi); }
     }
-    const c = { t, IF: IFi, ID: st.ID, EX: st.EX, MEM: st.MEM, WB: st.WB, pc, pcsrc: 0, brI: null, stall: false, flush: false, fwA: "00", fwB: "00", ev: [], regw: null, memw: null, conf: [] };
+    const c = { t, IF: IFi, ID: st.ID, EX: st.EX, MEM: st.MEM, WB: st.WB, pc, pcsrc: 0, brI: null, brAt: "", stall: false, flush: false, fwA: "00", fwB: "00", ev: [], regw: null, memw: null, conf: [] };
     if (!c.IF && !c.ID && !c.EX && !c.MEM && !c.WB) break;
     PSTG.forEach(([k]) => { if (c[k]) c[k].rows[t] = k; });
     if (c.IF && c.IF.rows[t - 1] === "IF") c.ifAgain = true;
@@ -2405,16 +2585,20 @@ function simPipe(prog, fw, br, hdu) {
       if (br === "di" && I.cls === "BEQ") {
         I.ext = sx(I.p.imm);
         I.bt = (I.addr + 4 + ((I.ext << 2) >>> 0)) >>> 0;
-        I.zero = 0;
-        if (I.vRs === I.vRt) I.zero = 1;
-        I.taken = I.zero === 1;
-        if (I.ne) I.taken = I.zero === 0;
+        let zv = 0;
+        if (I.vRs === I.vRt) zv = 1;
+        pDecide(I, zv);
+      }
+      if (I.cls === "J") {
+        I.bt = ((((I.addr + 4) & 0xF0000000) >>> 0) | ((I.p.target << 2) >>> 0)) >>> 0;
+        I.taken = true;
       }
     }
     const X = c.EX;
     const M = c.MEM;
-    if (X && !X.bub && X.cls !== "NOP") {
+    if (X && !X.bub && X.cls !== "NOP" && X.cls !== "J") {
       let a = X.vRs, b = X.vRt;
+      const useB = X.cls !== "LW" && X.cls !== "I";
       if (fw) {
         const fwd = reg => {
           if (M && !M.bub && M.sig.RegWrite === "1" && M.dest !== 0 && M.dest === reg) return ["10", M.res, M];
@@ -2425,14 +2609,15 @@ function simPipe(prog, fw, br, hdu) {
         c.fwA = fa[0]; c.fwB = fb[0];
         if (fa[1] !== null) a = fa[1];
         if (fb[1] !== null) b = fb[1];
-        [[fa, "A", X.p.rs, true], [fb, "B", X.p.rt, X.cls !== "LW"]].forEach(([f, sd, reg, use]) => {
+        [[fa, "A", X.p.rs, true], [fb, "B", X.p.rt, useB]].forEach(([f, sd, reg, use]) => {
           if (f[0] === "10" && f[2].cls === "LW" && use) c.ev.push({ k: "fwlw", s: sd, to: X, from: f[2], reg, val: f[1] });
         });
         if (fa[2]) c.ev.push({ k: "fw", s: "A", v: fa[0], to: X, from: fa[2], reg: X.p.rs, val: a, used: !(br === "di" && X.cls === "BEQ") });
-        if (fb[2]) c.ev.push({ k: "fw", s: "B", v: fb[0], to: X, from: fb[2], reg: X.p.rt, val: b, used: X.cls !== "LW" && !(br === "di" && X.cls === "BEQ") });
+        if (fb[2]) c.ev.push({ k: "fw", s: "B", v: fb[0], to: X, from: fb[2], reg: X.p.rt, val: b, used: useB && !(br === "di" && X.cls === "BEQ") });
       }
       X.A = a >>> 0; X.Bf = b >>> 0;
       X.ext = sx(X.p.imm);
+      if (X.cls === "I" && (X.p.cls === "ANDI" || X.p.cls === "ORI" || X.p.cls === "LUI")) X.ext = X.p.imm & 0xFFFF;
       X.aluB = X.Bf;
       if (X.sig.ALUSrc === "1") X.aluB = X.ext;
       X.res = pAlu(X, X.A, X.aluB);
@@ -2441,11 +2626,13 @@ function simPipe(prog, fw, br, hdu) {
         if (X.res === 0) X.zero = 1;
         X.bt = (X.addr + 4 + ((X.ext << 2) >>> 0)) >>> 0;
       }
+      if (br === "mem" && X.cls === "BEQ") pDecide(X, X.zero);
       X.dest = X.p.rt;
       if (X.sig.RegDst === "1") X.dest = X.p.rd;
+      if (X.cls === "BEQ" || X.cls === "SW") X.dest = 0;
       X.exCycle = t;
-    } else if (X && X.cls === "NOP") { X.dest = 0; X.res = 0; }
-    if (M && !M.bub && M.cls !== "NOP") {
+    } else if (X && (X.cls === "NOP" || X.cls === "J")) { X.dest = 0; X.res = 0; }
+    if (M && !M.bub && M.cls !== "NOP" && M.cls !== "J") {
       if (M.cls === "LW") {
         const al = M.res >>> 0;
         M.memKnown = al in mem;
@@ -2455,24 +2642,28 @@ function simPipe(prog, fw, br, hdu) {
       } else if (M.cls === "SW") {
         mem[M.res >>> 0] = M.Bf >>> 0;
         c.memw = [M.res >>> 0, M.Bf >>> 0];
-      } else if (M.cls === "R") {
+      } else if (M.cls === "R" || M.cls === "I") {
         M.wbv = M.res;
       } else if (M.cls === "BEQ" && br === "mem") {
-        M.taken = M.zero === 1;
-        if (M.taken) { c.pcsrc = 1; c.brI = M; }
+        if (M.taken) { c.pcsrc = 1; c.brI = M; c.brAt = "mem"; }
+        else c.ev.push({ k: "brno", b: M });
       }
     }
-    if (hdu && X && X.sig.MemRead === "1" && I && !I.bub && I.cls !== "NOP" && (X.p.rt === I.p.rs || X.p.rt === I.p.rt)) c.stall = true;
+    if (hdu && X && X.sig.MemRead === "1" && I && !I.bub && I.cls !== "NOP" && I.cls !== "J" && (X.p.rt === I.p.rs || X.p.rt === I.p.rt)) c.stall = true;
     if (c.pcsrc) c.stall = false;
-    if (br === "di" && I && !I.bub && I.cls === "BEQ" && I.taken && !c.stall) { c.pcsrc = 1; c.brI = I; }
+    if (!c.pcsrc && br === "di" && I && !I.bub && I.cls === "BEQ" && !c.stall) {
+      if (I.taken) { c.pcsrc = 1; c.brI = I; c.brAt = "di"; }
+      else c.ev.push({ k: "brno", b: I });
+    }
+    if (!c.pcsrc && I && !I.bub && I.cls === "J") { c.pcsrc = 1; c.brI = I; c.brAt = "di"; }
     if (c.stall) c.ev.push({ k: "stall", lw: X, who: I, reg: X.p.rt });
     if (c.pcsrc) {
       let gone = [c.IF];
-      if (br === "mem") gone = [c.IF, c.ID, c.EX];
+      if (c.brAt === "mem") gone = [c.IF, c.ID, c.EX];
       gone = gone.filter(i => i && !i.bub);
       gone.forEach(i => { i.discarded = t; });
       c.flush = true;
-      c.ev.push({ k: "branch", b: c.brI, to: c.brI.bt, gone });
+      c.ev.push({ k: "branch", b: c.brI, to: c.brI.bt, gone, at: c.brAt });
     }
     if (I && !I.bub && I.cls !== "NOP") {
       const brdi = br === "di" && I.cls === "BEQ";
@@ -2485,10 +2676,22 @@ function simPipe(prog, fw, br, hdu) {
         });
       }
     }
+    if (nops && !c.pcsrc && !c.stall && c.IF && !c.IF.bub && c.IF.cls !== "NOP") {
+      const nd = needNops(c.IF, c, t);
+      if (nd) {
+        const C = c.IF;
+        delete C.rows[t];
+        const nop = pNop(uid++, C, nd);
+        nop.rows[t] = "IF";
+        insts.splice(insts.indexOf(C), 0, nop);
+        c.IF = nop; c.nopFor = C; c.ifAgain = false;
+        c.ev.push({ k: "nop", nop, C, P: nd.P, reg: nd.reg, rule: nd.rule, er: nd.er, left: nd.n });
+      }
+    }
     cycles.push(c);
-    const nb = i => { if (!i) return null; return pBubble(uid++, "desvio"); };
+    const nb = i => { if (!i) return null; return pBubble(uid++, "desvio", i); };
     if (c.pcsrc) {
-      if (br === "mem") st = { ID: nb(c.IF), EX: nb(c.ID), MEM: nb(c.EX), WB: M };
+      if (c.brAt === "mem") st = { ID: nb(c.IF), EX: nb(c.ID), MEM: nb(c.EX), WB: M };
       else st = { ID: nb(c.IF), EX: c.ID, MEM: c.EX, WB: M };
       hold = null; pc = c.brI.bt;
     } else if (c.stall) {
@@ -2496,6 +2699,9 @@ function simPipe(prog, fw, br, hdu) {
       insts.push(b);
       st = { ID: c.ID, EX: b, MEM: c.EX, WB: M };
       hold = c.IF;
+    } else if (c.nopFor) {
+      st = { ID: c.IF, EX: c.ID, MEM: c.EX, WB: M };
+      hold = c.nopFor;
     } else {
       st = { ID: c.IF, EX: c.ID, MEM: c.EX, WB: M };
       hold = null; pc = (pc + 4) >>> 0;
@@ -2517,6 +2723,7 @@ function simPipe(prog, fw, br, hdu) {
 function runPipe() {
   const err = document.getElementById("pipeErr");
   const pr = parsePipe(document.getElementById("pipeCode").value);
+  PPROG = pr;
   if (pr.errs.length) { err.textContent = pr.errs.join(" · "); err.hidden = false; PSIM = null; return; }
   if (!pr.items.length) { err.textContent = "Escreva pelo menos uma instrução."; err.hidden = false; PSIM = null; return; }
   err.hidden = true;
@@ -2548,12 +2755,12 @@ function pipeOn(c, fw, stg) {
     if (pReal(I)) {
       add(["op"]);
       if (I.cls === "R") add(["rs", "rt", "rd1", "rd2", "rd_idex"]);
-      if (I.cls === "LW") add(["rs", "imm", "se_out", "rd1", "rt_idex"]);
+      if (I.cls === "LW" || I.cls === "I") add(["rs", "imm", "se_out", "rd1", "rt_idex"]);
       if (I.cls === "SW") add(["rs", "rt", "imm", "se_out", "rd1", "rd2"]);
       if (I.cls === "BEQ") add(["rs", "rt", "imm", "se_out", "rd1", "rd2"]);
       if (I.cls === "BEQ" && !di) add(["pc4_id"]);
       if (I.cls === "BEQ" && di) { add(["pc4_di", "ext_di", "sh_di", "cmp_a", "cmp_b", "cmp_out", "cmp_n"]); if (c.pcsrc) add(["bt_di"]); }
-      if (fw) { add(["rs_idex"]); if (I.cls !== "LW") add(["rt_idex"]); }
+      if (fw && I.cls !== "J") { add(["rs_idex"]); if (I.cls !== "LW") add(["rt_idex"]); }
     }
   }
   const X = c.EX;
@@ -2561,18 +2768,18 @@ function pipeOn(c, fw, stg) {
   if (X) {
     add(["c_extrunk", "c_alusrc", "c_aluop", "c_regdst", "c_wbpass", "c_mpass"]);
     if (fw) add(["c_adA", "c_adB", "rs_ex", "rt_fu", "exmem_rd", "memer_rd"]);
-    if (pReal(X) && !(di && X.cls === "BEQ")) {
+    if (pReal(X) && X.cls !== "J" && !(di && X.cls === "BEQ")) {
       const ra = ["fa_out"], rb = ["fb_out"];
       if (c.fwA === "00") ra.push("rd1_fa");
       if (c.fwB === "00") rb.push("rd2_fb");
       add(["mux_alu", "aluctrl"]);
       add(ra);
       if (X.cls === "R") add(rb.concat(["funct", "res_ex", "rd_ex", "dest_ex"]));
-      if (X.cls === "LW") add(["ext_alu", "res_ex", "rt_ex", "dest_ex"]);
+      if (X.cls === "LW" || X.cls === "I") add(["ext_alu", "res_ex", "rt_ex", "dest_ex"]);
       if (X.cls === "SW") add(rb.concat(["data_w", "ext_alu", "res_ex"]));
       if (X.cls === "BEQ") add(rb.concat(["zero_ex", "pc4_ex", "sh_in", "sh_addb", "bt_ex"]));
       if (fw) {
-        const useB = X.cls !== "LW";
+        const useB = X.cls !== "LW" && X.cls !== "I";
         if (c.fwA === "10") add(["fwd10_t", "fwd10_a", "res_mem"]);
         if (c.fwA === "01") add(["fwd01_t", "fwd01_a"]);
         if (useB && c.fwB === "10") add(["fwd10_t", "fwd10_b", "res_mem"]);
@@ -2586,7 +2793,7 @@ function pipeOn(c, fw, stg) {
     add(["c_mtrunk", "c_memwrite", "c_memread", "c_wbpass2"]);
     if (!di) add(["c_branch", "c_pcsrc"]);
     if (pReal(M)) {
-      if (M.cls === "R") add(["res_mem", "byp", "dest_mem"]);
+      if (M.cls === "R" || M.cls === "I") add(["res_mem", "byp", "dest_mem"]);
       if (M.cls === "LW") add(["res_mem", "addr", "rdata", "dest_mem"]);
       if (M.cls === "SW") add(["res_mem", "addr", "wdata_mem"]);
       if (M.cls === "BEQ" && !di) { add(["zero_mem"]); if (M.taken) add(["bt_back"]); }
@@ -2597,7 +2804,7 @@ function pipeOn(c, fw, stg) {
   if (W) {
     add(["c_wbtrunk", "c_memtoreg", "c_regwrite"]);
     if (pReal(W)) {
-      if (W.cls === "R") add(["alu_er", "wb_out", "wreg_er"]);
+      if (W.cls === "R" || W.cls === "I") add(["alu_er", "wb_out", "wreg_er"]);
       if (W.cls === "LW") add(["rdata_er", "wb_out", "wreg_er"]);
     }
   }
@@ -2613,13 +2820,13 @@ function pipeComps(c, fw, cst) {
   const di = PIPE.br === "di";
   cur = "ID";
   if (I) { add(["BIDI", "MUXCTL"]); if (PIPE.hdu) add(["HDU"]); }
-  if (pReal(I)) { add(["UC", "REG"]); if (I.cls !== "R") add(["SE"]); }
+  if (pReal(I)) { add(["UC"]); if (I.cls !== "J") add(["REG"]); if (I.cls !== "R" && I.cls !== "J") add(["SE"]); }
   if (di && pReal(I) && I.cls === "BEQ") add(["SH2DI", "ADDDI", "CMP", "GAND1", "GAND2", "GOR"]);
   cur = "EX";
   if (X) { add(["DIEX", "DIEX_WB", "DIEX_M", "DIEX_EX"]); if (fw) add(["FU"]); }
-  if (pReal(X) && !(di && X.cls === "BEQ")) {
+  if (pReal(X) && X.cls !== "J" && !(di && X.cls === "BEQ")) {
     add(["ALU", "ALUC", "MUXALU", "FA", "FB"]);
-    if (X.cls === "R" || X.cls === "LW") add(["MUXRD"]);
+    if (X.cls === "R" || X.cls === "LW" || X.cls === "I") add(["MUXRD"]);
     if (X.cls === "BEQ") add(["SH2", "ADDB"]);
   }
   cur = "MEM";
@@ -2629,7 +2836,7 @@ function pipeComps(c, fw, cst) {
   if (pReal(M) && M.cls === "SW") wr.DM = 1;
   cur = "WB";
   if (W) add(["MEMER", "MEMER_WB"]);
-  if (pReal(W) && (W.cls === "R" || W.cls === "LW")) { add(["MUXMR", "REG"]); wr.REG = 1; }
+  if (pReal(W) && (W.cls === "R" || W.cls === "LW" || W.cls === "I")) { add(["MUXMR", "REG"]); wr.REG = 1; }
   return { cm, wr };
 }
 function pSig(i, k) { if (!i) return "X"; return i.sig[k]; }
@@ -2640,7 +2847,10 @@ function pipeSignals(c, fw) {
   ["Branch", "MemRead", "MemWrite"].forEach(k => { s[k] = pSig(c.MEM, k); });
   ["RegWrite", "MemToReg"].forEach(k => { s[k] = pSig(c.WB, k); });
   s.PCSrc = String(c.pcsrc);
-  if (PIPE.br === "di") { s.BranchDI = pSig(c.ID, "Branch"); s.NBranchDI = pSig(c.ID, "NBranch"); s["Elimina.BI"] = String(c.pcsrc); }
+  s.DVI = pSig(c.ID, "DVI");
+  s["Elimina.BI"] = pBit(c.pcsrc && c.brAt === "di", "1", "0");
+  if (PIPE.br === "di") { s.BranchDI = pSig(c.ID, "Branch"); s.NBranchDI = pSig(c.ID, "NBranch"); }
+  else s.NBranch = pSig(c.MEM, "NBranch");
   s["Adianta.A"] = "XX"; s["Adianta.B"] = "XX";
   if (c.EX) { s["Adianta.A"] = c.fwA; s["Adianta.B"] = c.fwB; }
   s.PCWrite = pBit(c.stall, "0", "1");
@@ -2657,7 +2867,7 @@ function pipeCtlVal(id) {
   let idSig = I;
   if (c.stall) idSig = null;
   const m = {
-    c_pcsrc: c.pcsrc === 1, c_pcwrite: !c.stall, c_ifidwrite: !c.stall, c_bolha: c.stall, c_hzmr: pIs(X, "MemRead", "1"),
+    c_pcsrc: c.pcsrc === 1 && c.brAt === "mem", c_pcwrite: !c.stall, c_ifidwrite: !c.stall, c_bolha: c.stall, c_hzmr: pIs(X, "MemRead", "1"),
     c_ctl_out: anyOne(I, ex.concat(mm, wb)), c_ctl_uc: anyOne(I, ex.concat(mm, wb)), c_ctl_zero: false, c_ctl_mux: anyOne(idSig, ex.concat(mm, wb)),
     c_ctl_wb: anyOne(idSig, wb), c_ctl_m: anyOne(idSig, mm), c_ctl_ex: anyOne(idSig, ex),
     c_wbpass: anyOne(X, wb), c_mpass: anyOne(X, mm), c_extrunk: anyOne(X, ex),
@@ -2666,7 +2876,7 @@ function pipeCtlVal(id) {
     c_wbpass2: anyOne(M, wb), c_mtrunk: anyOne(M, mm), c_branch: pIs(M, "Branch", "1"),
     c_memwrite: pIs(M, "MemWrite", "1"), c_memread: pIs(M, "MemRead", "1"),
     c_wbtrunk: anyOne(W, wb), c_memtoreg: pIs(W, "MemToReg", "1"), c_regwrite: pIs(W, "RegWrite", "1"),
-    c_branch_di: pIs(I, "Branch", "1"), c_pcsrc_di: c.pcsrc === 1, c_ifflush: c.pcsrc === 1,
+    c_branch_di: pIs(I, "Branch", "1"), c_pcsrc_di: c.pcsrc === 1 && c.brAt === "di", c_ifflush: c.pcsrc === 1 && c.brAt === "di",
     c_nbranch_di: pIs(I, "NBranch", "1"),
     c_and1_di: pIs(I, "Branch", "1") && I.zero === 1 && !c.stall,
     c_and2_di: pIs(I, "NBranch", "1") && I.zero === 0 && !c.stall
@@ -2700,7 +2910,7 @@ function pTagLines(id) {
   if (!c) return null;
   const I = c.ID, X = c.EX, M = c.MEM, W = c.WB;
   if (id === "pc_im") return ["PC = " + c.pc];
-  if (pReal(I)) {
+  if (pReal(I) && I.cls !== "J") {
     if (id === "rs") return ["nº $" + I.p.rs];
     if (id === "rt") return ["nº $" + I.p.rt];
     if (id === "rd1") return ["$" + I.p.rs + " = " + fmtV(I.vRs)];
@@ -2710,12 +2920,13 @@ function pTagLines(id) {
   }
   if (pReal(X)) {
     if (id === "fa_out" || id === "rd1_ex") return ["A = " + fmtV(X.A)];
-    if ((id === "fb_out" || id === "rd2_ex") && X.cls !== "LW") return ["B = " + fmtV(X.Bf)];
+    if (X.cls === "J") return null;
+    if ((id === "fb_out" || id === "rd2_ex") && X.cls !== "LW" && X.cls !== "I") return ["B = " + fmtV(X.Bf)];
     if (id === "mux_alu" && X.sig.ALUSrc === "1") return ["imm " + fmtV(X.ext)];
     if (id === "res_ex") return [fmtV(X.res)];
-    if (id === "dest_ex" && (X.cls === "R" || X.cls === "LW")) return ["nº $" + X.dest];
+    if (id === "dest_ex" && (X.cls === "R" || X.cls === "LW" || X.cls === "I")) return ["nº $" + X.dest];
   }
-  if (pReal(M)) {
+  if (pReal(M) && M.cls !== "J") {
     if (id === "addr") return ["End. " + fmtV(M.res)];
     if (id === "rdata" && M.cls === "LW") return ["lido " + fmtV(M.memv)];
     if (id === "wdata_mem" && M.cls === "SW") return ["grava " + fmtV(M.Bf)];
@@ -2723,7 +2934,7 @@ function pTagLines(id) {
     if (id === "bt_back" && M.taken) return ["PC ← " + M.bt];
     if (id === "byp") return ["Res. " + fmtV(M.res)];
   }
-  if (pReal(W)) {
+  if (pReal(W) && W.cls !== "J" && W.sig.RegWrite === "1") {
     if (id === "wb_out") { if (W.dest === 0) return ["$0: descartado"]; return ["$" + W.dest + " ← " + fmtV(W.wbv)]; }
     if (id === "wreg_er") return ["nº $" + W.dest];
   }
@@ -2740,9 +2951,9 @@ function pLbl(id) {
   const I = c.ID, X = c.EX, M = c.MEM, W = c.WB;
   const m = { pc_im: "PC=" + c.pc, pc_add: "PC", pc4_if: "PC+4", ibus_if: "instr.", ibus_id: "instr.", op: "Op" };
   if (pReal(I)) { m.rs = "$" + I.p.rs; m.rt = "$" + I.p.rt; m.rd1 = fmtV(I.vRs); m.rd2 = fmtV(I.vRt); if (c.pcsrc && I.bt !== undefined) m.bt_di = "PC←" + I.bt; }
-  if (pReal(X)) { m.fa_out = fmtV(X.A); m.rd1_ex = fmtV(X.A); m.res_ex = fmtV(X.res); }
+  if (pReal(X) && X.cls !== "J") { m.fa_out = fmtV(X.A); m.rd1_ex = fmtV(X.A); m.res_ex = fmtV(X.res); }
   if (pReal(M)) { m.fwd10_t = fmtV(M.res); if (M.cls === "LW") m.rdata = fmtV(M.memv); if (M.taken) m.bt_back = "PC←" + M.bt; }
-  if (pReal(W)) { m.fwd01_t = fmtV(W.wbv); m.wb_out = fmtV(W.wbv); }
+  if (pReal(W) && W.sig.RegWrite === "1") { m.fwd01_t = fmtV(W.wbv); m.wb_out = fmtV(W.wbv); }
   return m[id] || "";
 }
 const PWAVE = {
@@ -2820,6 +3031,7 @@ function renderPipe() {
     pipeDecor(null);
     pipeArrows();
     renderPipeSigTbl(null);
+    renderPipeEsc(null);
     return;
   }
   PSIM.cycles.forEach((cc, i) => {
@@ -2855,7 +3067,7 @@ function renderPipe() {
   D.ucOp.textContent = "";
   if (pReal(I)) D.ucOp.textContent = "Op " + I.p.op.toString(2).padStart(6, "0");
   let sym = "";
-  if (pReal(X)) { sym = X.p.sym; if (X.cls === "LW" || X.cls === "SW") sym = "+"; if (X.cls === "BEQ") sym = "−"; }
+  if (pReal(X)) { sym = X.p.sym; if (X.cls === "LW" || X.cls === "SW") sym = "+"; if (X.cls === "BEQ") sym = "−"; if (X.cls === "J") sym = ""; }
   D.aluOp.textContent = sym;
   PSTG.forEach(([k]) => {
     const i = c[k], t = D.stg[k];
@@ -2873,6 +3085,7 @@ function renderPipe() {
   renderPipeExplain(c, fw, sg);
   renderPipeSigTbl(c);
   renderPipeChart(c);
+  renderPipeEsc(c);
   renderPipeRegs(c, fw);
   renderPipeHaz(fw);
   renderPipeTime();
@@ -2887,12 +3100,15 @@ function renderPipeExplain(c, fw, sg) {
   const SRC = { "10": "do EX/MEM", "01": "do MEM/ER", "00": "do banco, via DI/EX" };
   let where = "MEM";
   if (di) where = "DI";
-  if (c.IF) {
+  if (c.pcsrc) where = c.brAt.toUpperCase();
+  if (c.IF && c.nopFor) {
+    L.IF = "<b class='mono'>nop</b> posto por software: " + pn(c.nopFor) + " ainda não pode entrar no pipeline (veja o motivo na resolução acima). Ela é buscada no ciclo seguinte.";
+  } else if (c.IF) {
     let t = pn(c.IF) + ": a M.I. lê a instrução no endereço " + c.pc + "; o somador calcula PC + 4 = " + (c.pc + 4) + ".";
     if (c.ifAgain) t = pn(c.IF) + ": buscada de novo, porque no ciclo anterior o PC não foi escrito.";
     if (c.stall) t += " PCWrite = 0: o PC não muda e ela será buscada de novo.";
     if (c.pcsrc) t += " PCSrc = 1 (vem do " + where + "): no fim do ciclo o PC recebe " + c.brI.bt + ", o endereço do desvio.";
-    if (c.flush && di) t += " <span class='bad'>Descartada: IF.Flush (Elimina.BI) zera a instrução no BI/DI (slide 45).</span>";
+    if (c.flush && c.brAt === "di") t += " <span class='bad'>Descartada: IF.Flush (Elimina.BI) zera a instrução no BI/DI (slide 45).</span>";
     else if (c.flush) t += " <span class='bad'>Descartada no fim do ciclo.</span>";
     L.IF = t;
   } else {
@@ -2903,7 +3119,10 @@ function renderPipeExplain(c, fw, sg) {
   if (I) {
     let t = pName(I) + ": sinais = 0.";
     if (I.cls === "NOP") t = pn(I) + ": não faz nada (todos os sinais = 0).";
-    if (pReal(I)) {
+    if (I.bub && I.why === "desvio" && I.of) t = "NOP: era " + escapeHtml(I.of.name) + ", descartada pelo desvio. Todos os sinais = 0.";
+    if (pReal(I) && I.cls === "J") {
+      t = pn(I) + ": a U.C. vê o Op 000010 e faz DVI = 1. O endereço do salto é montado já no DI: os 4 bits de cima do PC + 4 com o destino << 2 = " + I.bt + ". Elimina.BI = 1 descarta a instrução que está na busca: perde 1 ciclo, como o desvio otimizado. Os slides 45 e 51 não desenham o caminho do j; o quadro de 03/12 põe o DVI junto do Branch e do NBranch no DI.";
+    } else if (pReal(I)) {
       t = pn(I) + ": a U.C. decodifica o Op e gera os sinais, que vão para o DI/EX. Lê $" + I.p.rs + " = " + fmtV(I.vRs);
       if (I.cls !== "LW") t += " e $" + I.p.rt + " = " + fmtV(I.vRt);
       t += ".";
@@ -2915,6 +3134,7 @@ function renderPipeExplain(c, fw, sg) {
         t += " O comparador (=) vê que são " + eq + ": (=) = " + I.zero + ". O somador do DI calcula PC + 4 + (imm << 2) = " + I.bt + ".";
         let f = "Branch = 1 e (=) = " + I.zero;
         if (I.ne) f = "NBranch = 1 e ¬(=) = " + (1 - I.zero);
+        if (I.forced) { let o = "não ocorre"; if (I.taken) o = "ocorre"; f = "Pelo enunciado, o desvio " + o + ". " + f; }
         if (c.stall) t += " Como está parada, o desvio só é decidido quando ela sair da parada.";
         else if (I.taken) t += " " + f + ": a AND dá 1, o OR dá 1 → PCSrc = 1 e Elimina.BI = 1. Desvia já no DI.";
         else t += " " + f + ": as duas AND dão 0 → PCSrc = 0. Não desvia (a predição de não desviar acertou).";
@@ -2926,20 +3146,21 @@ function renderPipeExplain(c, fw, sg) {
       if (k.brdi) t += " <span class='bad'>Conflito no comparador: $" + k.reg + " ainda vai ser escrito por " + escapeHtml(k.p.name) + ". Os slides não mostram adiantamento para o DI; usei o valor do banco, que está velho.</span>";
       else t += " <span class='bad'>Conflito: lê $" + k.reg + " antes de " + escapeHtml(k.p.name) + " escrever. Pega o valor antigo.</span>";
     });
-    if (c.flush && !I.bub && !di) t += " <span class='bad'>Descartada no fim do ciclo.</span>";
+    if (c.flush && !I.bub && c.brAt === "mem") t += " <span class='bad'>Descartada no fim do ciclo.</span>";
     L.ID = t;
   }
   if (X) {
     let t = pName(X) + ": sinais EX, M e WB = 0. Nada é escrito por ela.";
     if (X.cls === "NOP") t = pn(X) + ": não faz nada.";
     if (pReal(X) && X.cls === "BEQ" && di) t = pn(X) + ": o desvio já foi resolvido no DI; daqui em diante ela não faz nada útil.";
+    else if (pReal(X) && X.cls === "J") t = pn(X) + ": nada; o j já saltou no DI.";
     else if (pReal(X)) {
-      const op = { R: "A " + X.p.sym + " B", LW: "A + imm (endereço)", SW: "A + imm (endereço)", BEQ: "A − B (só para o Zero)" }[X.cls];
+      const op = { R: "A " + X.p.sym + " B", I: "A " + X.p.sym + " imm", LW: "A + imm (endereço)", SW: "A + imm (endereço)", BEQ: "A − B (só para o Zero)" }[X.cls];
       t = pn(X) + ": a ULA faz " + op + " = " + fmtV(X.res) + ".";
       if (!fw) t += " Sem a UA, os muxes antes da ULA ficam em 00: A e B são os valores lidos do banco no DI.";
       if (fw) {
         t += " Adianta.A = " + c.fwA + " (A = " + fmtV(X.A) + " " + SRC[c.fwA] + ")";
-        if (X.cls !== "LW") t += ", Adianta.B = " + c.fwB + " (B = " + fmtV(X.Bf) + " " + SRC[c.fwB] + ").";
+        if (X.cls !== "LW" && X.cls !== "I") t += ", Adianta.B = " + c.fwB + " (B = " + fmtV(X.Bf) + " " + SRC[c.fwB] + ").";
         else if (c.fwB !== "00") t += ". Adianta.B = " + c.fwB + ", mas ALUSrc = 1 escolhe o imediato: o valor adiantado é ignorado.";
         else t += ".";
       }
@@ -2947,10 +3168,10 @@ function renderPipeExplain(c, fw, sg) {
         t += " <span class='bad'>Valor errado em Adianta." + e.s + ": o EX/MEM tem o endereço que o " + escapeHtml(e.from.name) + " calculou (" + fmtV(e.val) + "), não o dado da memória. Sem a UDC, o adiantamento não resolve lw seguido de uso (slide 37).</span>";
       });
       if (X.cls === "BEQ") t += " Em paralelo: PC + 4 + (imm << 2) = " + X.bt + ". Zero = " + X.zero + " vai para o EX/MEM.";
-      if (X.cls === "R" || X.cls === "LW") t += " RegDst = " + X.sig.RegDst + ": destino $" + X.dest + ".";
+      if (X.cls === "R" || X.cls === "LW" || X.cls === "I") t += " RegDst = " + X.sig.RegDst + ": destino $" + X.dest + ".";
       if (X.cls === "SW") t += " O dado a gravar (" + fmtV(X.Bf) + ") segue para o EX/MEM.";
     }
-    if (c.flush && !X.bub && !di) t += " <span class='bad'>Descartada no fim do ciclo.</span>";
+    if (c.flush && !X.bub && c.brAt === "mem") t += " <span class='bad'>Descartada no fim do ciclo.</span>";
     L.EX = t;
   }
   if (M) {
@@ -2958,10 +3179,13 @@ function renderPipeExplain(c, fw, sg) {
     if (M.cls === "NOP") t = pn(M) + ": não faz nada.";
     if (pReal(M) && M.cls === "LW") { t = pn(M) + ": MemRead = 1, lê M.D.[" + M.res + "] = " + fmtV(M.memv) + "."; if (!M.memKnown) t += " (posição não informada, assumi 0)"; }
     if (pReal(M) && M.cls === "SW") t = pn(M) + ": MemWrite = 1, M.D.[" + M.res + "] ← " + fmtV(M.Bf) + ".";
-    if (pReal(M) && M.cls === "R") t = pn(M) + ": não usa a memória; o resultado " + fmtV(M.res) + " segue para o MEM/ER.";
+    if (pReal(M) && (M.cls === "R" || M.cls === "I")) t = pn(M) + ": não usa a memória; o resultado " + fmtV(M.res) + " segue para o MEM/ER.";
+    if (pReal(M) && M.cls === "J") t = pn(M) + ": não faz nada.";
     if (pReal(M) && M.cls === "BEQ" && di) t = pn(M) + ": não faz nada (o desvio foi no DI).";
     if (pReal(M) && M.cls === "BEQ" && !di) {
       t = pn(M) + ": Branch = 1 e Zero = " + M.zero + " → PCSrc = " + c.pcsrc + ".";
+      if (M.ne) t = pn(M) + ": NBranch = 1 e ¬Zero = " + (1 - M.zero) + " → PCSrc = " + c.pcsrc + ".";
+      if (M.forced) { let o = "não ocorre"; if (M.taken) o = "ocorre"; t += " (Pelo enunciado, o desvio " + o + ".)"; }
       if (M.taken) {
         const gone = [c.IF, c.ID, c.EX].filter(i => i && !i.bub);
         t += " Desvia para " + M.bt + ". A predição de não desviar errou: " + pList(gone) + " (BI, DI e EX) são descartadas (slide 42).";
@@ -2984,7 +3208,8 @@ function renderPipeExplain(c, fw, sg) {
 function pSigChips(c, fw, sg) {
   const di = PIPE.br === "di";
   const G = { IF: ["PCSrc", "PCWrite"], ID: ["IF/IDWrite", "Bolha"], EX: ["RegDst", "ALUOp", "ALUSrc", "Adianta.A", "Adianta.B"], MEM: ["MemRead", "MemWrite"], WB: ["RegWrite", "MemToReg"] };
-  if (di) G.ID.push("BranchDI", "NBranchDI", "Elimina.BI"); else G.MEM.unshift("Branch");
+  if (di) G.ID.push("BranchDI", "NBranchDI"); else G.MEM.unshift("Branch", "NBranch");
+  G.ID.push("DVI", "Elimina.BI");
   const fixed = { "Adianta.A": !fw, "Adianta.B": !fw, PCWrite: !PIPE.hdu, "IF/IDWrite": !PIPE.hdu, Bolha: !PIPE.hdu };
   const out = {};
   for (const k in G) {
@@ -2992,8 +3217,9 @@ function pSigChips(c, fw, sg) {
       const v = sg[n];
       let cl = "sc";
       if (/1/.test(v)) cl += " one"; else if (/^X+$/.test(v)) cl += " x";
-      let nm = n.replace("DI", "");
-      if (n === "IF/IDWrite") nm = n;
+      let nm = n;
+      if (n === "BranchDI") nm = "Branch";
+      if (n === "NBranchDI") nm = "NBranch";
       let extra = "";
       if (fixed[n]) extra = " <i>fixo</i>";
       return "<span class='" + cl + "'>" + nm + " <b>" + v + "</b>" + extra + "</span>";
@@ -3042,7 +3268,7 @@ function renderPipeChart(c) {
   pipeArrows();
 }
 function pv(v) { if (v === undefined || v === null) return "?"; return fmtV(v); }
-function pDest(i) { if (i.cls === "R" || i.cls === "LW") return "$" + i.dest; return "X"; }
+function pDest(i) { if (i.cls === "R" || i.cls === "LW" || i.cls === "I") return "$" + i.dest; return "X"; }
 function renderPipeRegs(c, fw) {
   const tb = document.getElementById("pipeRegsTbl");
   const I = c.ID, X = c.EX, M = c.MEM, W = c.WB;
@@ -3133,7 +3359,7 @@ function renderPipeTime() {
   const C = PSIM.cycles.length;
   const done = PSIM.insts.filter(i => pReal(i) && !i.discarded && Object.values(i.rows).indexOf("WB") >= 0);
   const n = done.length;
-  const cyc = { R: 4, LW: 5, SW: 4, BEQ: 3 };
+  const cyc = { R: 4, I: 4, LW: 5, SW: 4, BEQ: 3, J: 3 };
   let mc = 0;
   done.forEach(i => { mc += cyc[i.cls]; });
   const mono = n * clk, pipe = C * Tc, multi = mc * Tc;
@@ -3146,59 +3372,478 @@ function renderPipeTime() {
     "<div class='tot'><span class='k'>Multiciclo</span><span class='v'>" + fmt(multi) + " ns</span><span class='f'>" + mc + " ciclos × " + fmt(Tc) + " ns</span></div>" +
     "<div class='tot'><span class='k'>Ganho sobre o monociclo</span><span class='v'>" + g + "</span><span class='f'>" + fmt(mono) + " / " + fmt(pipe) + "</span></div></div>" +
     "<p class='note'>Sem paradas, n instruções levam 5 + (n − 1) ciclos: 4 para encher o pipeline e depois 1 por instrução. Exemplo do slide 6 (3 lw, M = ULA = 2, R = 1): monociclo 3 × 8 = 24 ns; pipeline (5 + 2) × 2 = 14 ns; ganho 1,71. Com mais 1000 instruções: 1003 × 8 / (1007 × 2) ≈ 3,98, perto do ideal 8 / 2 = 4. Não chega a 5 (nº de estágios) porque os estágios não são balanceados: 8 / 5 = 1,6 ns ≠ 2 ns (slide 5).</p>" +
-    "<p class='note'>Contei " + n + " instrução(ões) executada(s), sem bolhas, nops e descartadas. Multiciclo: tipo-R 4, lw 5, sw 4, beq 3 ciclos.</p>" +
+    "<p class='note'>Contei " + n + " instrução(ões) executada(s), sem bolhas, nops e descartadas. Multiciclo: tipo-R e tipo-I 4, lw 5, sw 4, beq/bne e j 3 ciclos.</p>" +
     "<p class='note'><b>No fim:</b> " + escapeHtml(pRegLine(PSIM.R, PSIM.R0)) + "</p>";
 }
-function renderPipeChips() {
-  const box = document.getElementById("pipeChips"); box.innerHTML = "";
+function pBranches() {
+  if (!PPROG) return [];
+  return PPROG.items.filter(it => it.p && (it.p.cls === "BEQ" || it.p.cls === "BNE"));
+}
+function pChip(label, pressed, onclick) {
+  const b = h("button", "chip", label);
+  b.type = "button";
+  b.setAttribute("aria-pressed", String(!!pressed));
+  b.onclick = onclick;
+  return b;
+}
+function pEachFromRule() {
+  if (PIPE.rule !== "all" && PIPE.rule !== "none") return;
+  pBranches().forEach(it => { PIPE.force[it.n] = PIPE.rule === "all"; });
+}
+function renderPipeCond() {
+  const box = document.getElementById("pipeCond");
+  box.innerHTML = "";
+  function row(k, chips) {
+    const r = h("div", "pc-row");
+    r.appendChild(h("span", "pc-k", k));
+    const cs = h("div", "chips");
+    chips.forEach(c => cs.appendChild(c));
+    r.appendChild(cs);
+    box.appendChild(r);
+  }
+  const set = f => () => { f(); onPipeInput(true); };
+  row("U.A. (adiantamento)", [
+    pChip("na execução", PIPE.fw, set(() => { PIPE.fw = true; })),
+    pChip("não implementada", !PIPE.fw, set(() => { PIPE.fw = false; }))
+  ]);
+  row("U.D.C. (bolha do lw)", [
+    pChip("sim", PIPE.hdu, set(() => { PIPE.hdu = true; })),
+    pChip("não", !PIPE.hdu, set(() => { PIPE.hdu = false; }))
+  ]);
+  row("Desvio", [
+    pChip("otimizado (decidido no D)", PIPE.br === "di", set(() => { PIPE.br = "di"; })),
+    pChip("não otimizado (decidido no M)", PIPE.br === "mem", set(() => { PIPE.br = "mem"; }))
+  ]);
+  row("Desvios condicionais", [
+    pChip("todos ocorrem", PIPE.rule === "all", set(() => { PIPE.rule = "all"; })),
+    pChip("nenhum ocorre", PIPE.rule === "none", set(() => { PIPE.rule = "none"; })),
+    pChip("cada um", PIPE.rule === "each", set(() => { pEachFromRule(); PIPE.rule = "each"; })),
+    pChip("pelos valores dos registradores", PIPE.rule === "val", set(() => { PIPE.rule = "val"; }))
+  ]);
+  const brs = pBranches();
+  if (PIPE.rule === "each" && brs.length) {
+    const l = h("div", "pc-brs");
+    brs.forEach(it => {
+      const r = h("div", "pc-br");
+      r.appendChild(h("span", "mono", it.n + ") " + it.src.replace(/\s+/g, " ")));
+      const f = PIPE.force[it.n];
+      [["ocorre", true], ["não ocorre", false], ["pelos valores", undefined]].forEach(([lb, v]) => {
+        r.appendChild(pChip(lb, f === v, set(() => {
+          if (v === undefined) delete PIPE.force[it.n];
+          else PIPE.force[it.n] = v;
+        })));
+      });
+      l.appendChild(r);
+    });
+    box.appendChild(l);
+  }
+  row("NOPs por software", [
+    pChip("inserir onde precisa (como na resolução)", PIPE.nops, set(() => { PIPE.nops = true; })),
+    pChip("não inserir (mostra o valor velho)", !PIPE.nops, set(() => { PIPE.nops = false; }))
+  ]);
+  const n = h("p", "note");
+  n.id = "pipeModeNote";
+  n.innerHTML = pipeModeText();
+  box.appendChild(n);
+}
+function syncPipeMode() { renderPipeCond(); }
+function pexMode(ex) {
+  let m = PFINAL;
+  if (ex.m) m = ex.m;
+  let nops = true;
+  if (m.nops === false) nops = false;
+  let rule = "val";
+  if (ex.rule) rule = ex.rule;
+  return { fw: m.fw, hdu: m.hdu, br: m.br, nops, rule, force: ex.force || {} };
+}
+function pexSame(ex) {
   const code = document.getElementById("pipeCode").value.trim();
-  PEX.forEach(ex => {
-    const b = h("button", "chip", ex.n); b.type = "button";
-    let same = code === ex.code.trim();
-    if (same && ex.m) same = ex.m.fw === PIPE.fw && ex.m.hdu === PIPE.hdu && ex.m.br === PIPE.br;
-    b.setAttribute("aria-pressed", String(same));
-    b.onclick = () => {
-      document.getElementById("pipeCode").value = ex.code;
-      document.getElementById("pipeRegs").value = ex.regs;
-      document.getElementById("pipeMem").value = ex.mem;
-      if (ex.m) { PIPE.fw = ex.m.fw; PIPE.hdu = ex.m.hdu; PIPE.br = ex.m.br; }
-      syncPipeMode();
-      onPipeInput();
-    };
-    box.appendChild(b);
+  if (code !== ex.code.trim()) return false;
+  const m = pexMode(ex);
+  if (m.fw !== PIPE.fw || m.hdu !== PIPE.hdu || m.br !== PIPE.br || m.nops !== PIPE.nops || m.rule !== PIPE.rule) return false;
+  if (m.rule === "each") {
+    const ks = Object.keys(m.force);
+    if (ks.length !== Object.keys(PIPE.force).length) return false;
+    if (ks.some(k => PIPE.force[k] !== m.force[k])) return false;
+  }
+  return true;
+}
+function pexLoad(ex) {
+  document.getElementById("pipeCode").value = ex.code;
+  document.getElementById("pipeRegs").value = ex.regs;
+  document.getElementById("pipeMem").value = ex.mem;
+  const m = pexMode(ex);
+  PIPE.fw = m.fw; PIPE.hdu = m.hdu; PIPE.br = m.br; PIPE.nops = m.nops; PIPE.rule = m.rule;
+  PIPE.force = Object.assign({}, m.force);
+}
+function applyPex(ex) {
+  pexLoad(ex);
+  onPipeInput();
+  if (ex.cyc && PSIM) {
+    S.pcyc = Math.min(ex.cyc - 1, PSIM.cycles.length - 1);
+    renderPipe();
+  }
+}
+function renderPipeChips() {
+  const box = document.getElementById("pipeChips");
+  box.innerHTML = "";
+  [["q", "Quadro"], ["s", "Slides e 17/11"]].forEach(([g, lb]) => {
+    const r = h("div", "pex-g");
+    r.appendChild(h("span", "pex-l", lb));
+    PEX.forEach(ex => {
+      let eg = "s";
+      if (ex.g) eg = ex.g;
+      if (eg !== g) return;
+      r.appendChild(pChip(ex.n, pexSame(ex), () => applyPex(ex)));
+    });
+    box.appendChild(r);
   });
 }
-function syncPipeMode() {
-  document.getElementById("pipeFw").checked = PIPE.fw;
-  document.getElementById("pipeHdu").checked = PIPE.hdu;
-  document.getElementById("pipeModeNote").innerHTML = pipeModeText();
-  document.querySelectorAll("#pipeBr button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.br === PIPE.br)));
+function onPipeInput(keep) {
+  animOff();
+  if (keep !== true) S.pcyc = 0;
+  runPipe();
+  syncPipeMode();
+  renderPipeChips();
+  renderPipe();
 }
-function onPipeInput() { animOff(); S.pcyc = 0; runPipe(); renderPipeChips(); renderPipe(); }
+const PSIG_SHOW = { MemToReg: "MemtoReg" };
+function pSigCols() {
+  const di = PIPE.br === "di";
+  const G = [["DI", ["DVI"]], ["EX", ["RegDst", "ALUSrc", "ALUOp"]], ["MEM", ["MemRead", "MemWrite"]], ["ER", ["MemToReg", "RegWrite"]]];
+  if (di) G[0][1] = ["Branch", "NBranch", "DVI"];
+  else G[2][1] = ["Branch", "NBranch", "MemRead", "MemWrite"];
+  return G;
+}
 function renderPipeSigTbl(c) {
   const tb = document.getElementById("pipeSig");
   const present = {};
   PSTG.forEach(([k]) => {
     if (!c || !c[k]) return;
     const i = c[k];
-    if (i.bub || i.cls === "NOP") present.BUB = 1; else if (i.ne) present.BNE = 1; else present[i.cls] = 1;
+    if (i.bub || i.cls === "NOP") present.BUB = 1;
+    else present[i.p.cls] = 1;
   });
-  const rows = [["Tipo-R", "R"], ["lw", "LW"], ["sw", "SW"], ["beq", "BEQ"], ["bolha / nop", "BUB"]];
-  if (PIPE.br === "di") rows.splice(4, 0, ["bne (Branch = 0, NBranch = 1)", "BNE"]);
-  let html = "<thead><tr><th rowspan='2'>Instrução</th><th colspan='3'>EX</th><th colspan='3'>MEM</th><th colspan='2'>ER</th></tr><tr><th>RegDst</th><th>ALUOp</th><th>ALUSrc</th><th>Branch</th><th>MemRead</th><th>MemWrite</th><th>RegWrite</th><th>MemToReg</th></tr></thead><tbody>";
+  const rows = [["Tipo-R", "R"], ["lw", "LW"], ["sw", "SW"], ["beq", "BEQ"], ["bne", "BNE"], ["addi", "ADDI"], ["andi *", "ANDI"], ["ori *", "ORI"], ["slti *", "SLTI"], ["lui *", "LUI"], ["j", "J"], ["nop / bolha / descartada", "BUB"]];
+  const G = pSigCols();
+  let html = "<thead><tr><th rowspan='2'>Instrução</th>" + G.map(g => "<th colspan='" + g[1].length + "'>" + g[0] + "</th>").join("") + "</tr><tr>";
+  G.forEach(g => g[1].forEach(k => { html += "<th>" + (PSIG_SHOW[k] || k) + "</th>"; }));
+  html += "</tr></thead><tbody>";
   rows.forEach(([n, k]) => {
     let cl = "";
     if (present[k]) cl = " class='cur'";
-    html += "<tr" + cl + "><td>" + n + "</td>" + PSIG_COLS.map(col => "<td>" + PSIG[k][col] + "</td>").join("") + "</tr>";
+    html += "<tr" + cl + "><td>" + n + "</td>";
+    G.forEach(g => g[1].forEach(col => { const v = PSIG[k][col]; html += "<td class='" + vcls(v) + "'>" + v + "</td>"; }));
+    html += "</tr>";
   });
   tb.innerHTML = html + "</tbody>";
-  let dn = "";
-  if (PIPE.br === "di") dn = "Com o desvio no DI, Branch e NBranch são usados já no DI e não seguem para o MEM (quadro de 17/11). beq: Branch = 1, NBranch = 0. bne: Branch = 0, NBranch = 1. O NBranch não está na tabela do slide 27; vale 0 para as outras instruções.";
+  let dn = "A busca não tem sinais de controle: a U.C. só gera os sinais no D (quadro de 03/12). ";
+  if (PIPE.br === "di") dn += "Desvio otimizado: Branch, NBranch e DVI são usados já no D e não seguem para o M (quadros de 17/11 e 03/12). ";
+  else dn += "Desvio no M (slide 28): Branch segue até o M. O NBranch no M (bne não otimizado) é dedução: o slide 28 só tem o beq. O j continua decidido no D pelo DVI. ";
+  dn += "* ALUOp livre, o mesmo código da aba Monociclo; na prova, declare o código que escolher. j: valores da tabela do monociclo (DVI = 1, o resto X ou 0).";
   document.getElementById("pipeSigDi").textContent = dn;
 }
 
+/* ---------- Pipeline: escadinha no formato do quadro (03/12) ---------- */
+const PTOK = { IF: "B", ID: "D", EX: "EX", MEM: "M", WB: "ER" };
+function pEscRows() {
+  const rows = [];
+  PSIM.insts.forEach(i => {
+    if (i.bub) return;
+    const ts = Object.keys(i.rows).map(Number).sort((a, b) => a - b);
+    if (!ts.length) return;
+    const toks = ts.map(t => ({ t, s: i.rows[t], x: PTOK[i.rows[t]], z: false }));
+    if (i.cls === "NOP") toks.forEach(k => { k.x = "0"; k.z = true; });
+    if (i.discarded) {
+      const seen = {};
+      toks.forEach(k => { seen[k.s] = 1; });
+      let t = ts[ts.length - 1];
+      for (let j = Object.keys(seen).length; j < 5; j++) { t++; toks.push({ t, s: null, x: "0", z: true }); }
+    }
+    rows.push({ i, toks });
+  });
+  return rows;
+}
+function pRef(i) {
+  if (!i) return "";
+  if (i.cls === "NOP") return "NOP";
+  return i.n + " (" + i.p.mn + ")";
+}
+function pFirst(i, stg) {
+  let m = 0;
+  for (const t in i.rows) if (i.rows[t] === stg && (!m || +t < m)) m = +t;
+  return m;
+}
+function pNeSvg(a, b) {
+  let ca = "a", cb = "b";
+  if (a) ca += " on" + a;
+  if (b) cb += " on" + b;
+  return "<svg class='ne' width='13' height='20' viewBox='0 0 13 20' aria-label='≠'><line class='" + ca + "' x1='1' y1='7.5' x2='12' y2='7.5'/><line class='" + cb + "' x1='1' y1='12.5' x2='12' y2='12.5'/><line x1='9' y1='2' x2='4' y2='18'/></svg>";
+}
+function pCondText() {
+  const p = [];
+  if (PIPE.fw) p.push("U.A. – execução"); else p.push("U.A. – não implementada");
+  if (PIPE.hdu) p.push("U.D.C. – sim"); else p.push("U.D.C. – não");
+  if (PIPE.rule === "all") p.push("desvios condicionais ocorrem");
+  else if (PIPE.rule === "none") p.push("desvios condicionais não ocorrem");
+  else if (PIPE.rule === "val") p.push("desvios pelos valores dos registradores");
+  else {
+    pBranches().forEach(it => {
+      const f = PIPE.force[it.n];
+      let o = "pelos valores";
+      if (f === true) o = "ocorre";
+      if (f === false) o = "não ocorre";
+      p.push(it.src.replace(/\s+/g, " ") + " " + o);
+    });
+  }
+  if (PIPE.br === "di") p.push("otimizada"); else p.push("não otimizada");
+  if (!PIPE.nops) p.push("sem nops");
+  return p.join(" · ");
+}
+function renderPipeEsc(c) {
+  const tb = document.getElementById("pescTbl");
+  document.getElementById("pescCond").textContent = pCondText();
+  if (!c || !PSIM) {
+    tb.innerHTML = "";
+    ["pescCap", "pescSig", "pescWhy"].forEach(id => { document.getElementById(id).innerHTML = ""; });
+    pescArcs();
+    return;
+  }
+  const N = PSIM.cycles.length;
+  const rows = pEscRows();
+  const fwm = {};
+  PSIM.cycles.forEach(cc => cc.ev.forEach(e => {
+    if (e.k !== "fw" || !e.used) return;
+    let o = fwm[e.to.uid];
+    if (!o) { o = {}; fwm[e.to.uid] = o; }
+    o[e.s] = e.v;
+    o.t = cc.t;
+  }));
+  let hh = "<thead><tr><th></th><th class='ins'></th>";
+  for (let t = 1; t <= N; t++) {
+    let cl = "tk", lb = String(t);
+    if (t === c.t) { cl += " cur"; lb = t + "°"; }
+    hh += "<th class='" + cl + "' data-c='" + (t - 1) + "' title='Sinais de controle do ciclo " + t + "'>" + lb + "</th>";
+    if (t < N) hh += "<th></th>";
+  }
+  hh += "</tr></thead><tbody>";
+  rows.forEach(({ i, toks }) => {
+    const byT = {};
+    toks.forEach(k => { byT[k.t] = k; });
+    const t0 = toks[0].t;
+    let rc = "";
+    if (i.discarded) rc = "dis";
+    if (i.cls === "NOP") rc = "nop";
+    let lab = i.n + "-", ins = i.name;
+    if (i.cls === "NOP") lab = "NOP";
+    if (i.auto) ins = "nop (software, antes do " + i.forI.n + ")";
+    if (i.discarded) ins += " · descartada";
+    hh += "<tr class='" + rc + "'><td class='nn'>" + lab + "</td><td class='ins' title='" + escapeHtml(ins) + "'>" + escapeHtml(ins) + "</td>";
+    for (let t = 1; t <= N; t++) {
+      const k = byT[t];
+      let cl = "tk", tx = "";
+      if (k) {
+        tx = k.x;
+        if (k.z) cl += " z";
+        if (t === c.t) cl += " on";
+      } else if (t < t0 && i.cls !== "NOP") cl += " lead";
+      if (t === c.t) cl += " cur";
+      hh += "<td class='" + cl + "' data-c='" + (t - 1) + "'>" + tx + "</td>";
+      if (t < N) {
+        let sc = "sp", sx = "";
+        const k2 = byT[t + 1];
+        if (k && k2) {
+          sx = "+";
+          if (k.s === "ID" && k2.s === "EX" && !i.discarded && i.cls !== "NOP") {
+            const f = fwm[i.uid];
+            let a = "", b = "";
+            if (f && f.t === t + 1) { a = f.A || ""; b = f.B || ""; }
+            sx = pNeSvg(a, b);
+          }
+        } else if (!k && t + 1 <= t0 && i.cls !== "NOP") sc += " lead";
+        hh += "<td class='" + sc + "' data-u='" + i.uid + "' data-t='" + t + "'>" + sx + "</td>";
+      }
+    }
+    hh += "</tr>";
+  });
+  tb.innerHTML = hh + "</tbody>";
+  tb.classList.toggle("noins", !PV.escIns);
+  tb.querySelectorAll("[data-c]").forEach(el => { el.onclick = () => { animOff(); S.pcyc = +el.dataset.c; renderPipe(); }; });
+  const real = PSIM.insts.filter(i => pReal(i) && !i.discarded && Object.values(i.rows).indexOf("WB") >= 0).length;
+  const nn = PSIM.insts.filter(i => i.cls === "NOP").length;
+  const dd = PSIM.insts.filter(i => !i.bub && i.discarded).length;
+  const bb = PSIM.insts.filter(i => i.bub && i.why === "lw").length;
+  let cap = "<span>Total: <strong>" + N + " ciclos</strong> (o último ER cai no ciclo " + N + ")</span><span>" + real + " executadas · " + nn + " NOP · " + dd + " descartadas · " + bb + " bolha(s) da U.D.C.</span>";
+  if (PSIM.capped) cap += "<span class='bad'>Parei em 200 ciclos: o laço parece infinito.</span>";
+  let ck = "";
+  if (PV.escIns) ck = " checked";
+  cap += "<label><input type='checkbox' id='pescIns'" + ck + "> mostrar a instrução ao lado do número</label>";
+  document.getElementById("pescCap").innerHTML = cap;
+  document.getElementById("pescIns").onchange = e => { PV.escIns = e.target.checked; renderPipe(); };
+  renderPescSig(c);
+  renderPescWhy();
+  pescArcs();
+  const sc = document.querySelector(".pesc-scroll"), hd = tb.querySelector("th.tk.cur");
+  if (sc && hd && sc.scrollWidth > sc.clientWidth) {
+    const l = hd.offsetLeft, w = sc.clientWidth;
+    if (l < sc.scrollLeft + 40 || l > sc.scrollLeft + w - 60) sc.scrollLeft = Math.max(0, l - w / 2);
+  }
+}
+function pescArcs() {
+  const svg = document.getElementById("pescArcs");
+  if (!svg) return;
+  svg.innerHTML = "";
+  if (!PSIM) return;
+  const box = svg.parentNode, tb = document.getElementById("pescTbl");
+  const br = box.getBoundingClientRect();
+  if (!br.width) return;
+  svg.setAttribute("viewBox", "0 0 " + br.width + " " + br.height);
+  function sp(u, t) {
+    const el = tb.querySelector("td.sp[data-u='" + u + "'][data-t='" + t + "']");
+    if (!el) return null;
+    return el.getBoundingClientRect();
+  }
+  PSIM.cycles.forEach(cc => cc.ev.forEach(e => {
+    let kind = "";
+    if (e.k === "fw" && e.used) kind = "f" + e.v;
+    if (e.k === "fwlw") kind = "fbad";
+    if (!kind) return;
+    const P = sp(e.from.uid, cc.t - 1), Q = sp(e.to.uid, cc.t - 1);
+    if (!P || !Q) return;
+    let dx = -3;
+    if (e.v === "01") dx = 3;
+    const x = (Q.left + Q.right) / 2 - br.left + dx;
+    const y1 = (P.top + P.bottom) / 2 - br.top + 5;
+    const gy = (Q.top + Q.bottom) / 2 - br.top;
+    let y2 = gy - 2.5;
+    if (e.s === "B") y2 = gy + 2.5;
+    E("path", { d: "M" + x + "," + y1 + " L" + x + "," + y2, class: kind }, svg);
+    if (kind === "fbad") return;
+    E("circle", { cx: x, cy: y2, r: 2.6, class: kind }, svg);
+    let tx = x - 4, an = "end";
+    if (e.v === "01") { tx = x + 4; an = "start"; }
+    E("text", { x: tx, y: y1 + 9, "text-anchor": an, class: kind }, svg, "$" + e.reg);
+  }));
+}
+function pEscWho(i) {
+  if (!i) return ["vazio", true];
+  if (i.bub && i.why === "desvio") {
+    let t = "NOP";
+    if (i.of && i.of.n) t += " (" + i.of.n + " descartada)";
+    return [t, true];
+  }
+  if (i.bub) return ["bolha (U.D.C.)", true];
+  if (i.cls === "NOP") return ["NOP", true];
+  return [i.n + " " + i.p.mn.toUpperCase(), false];
+}
+function renderPescSig(c) {
+  const box = document.getElementById("pescSig");
+  const N = PSIM.cycles.length;
+  const G = pSigCols();
+  const byStg = { ID: G[0][1], EX: G[1][1], MEM: G[2][1], WB: G[3][1] };
+  let html = "<h3>Sinais de controle no ciclo <input type='number' id='pescCyc' min='1' max='" + N + "' value='" + c.t + "'>°</h3>";
+  [["IF", "BUSCA"], ["ID", "DECOD."], ["EX", "EXEC."], ["MEM", "MEM"], ["WB", "ER"]].forEach(([k, nm]) => {
+    const i = c[k];
+    const w = pEscWho(i);
+    let who = w[0];
+    if (k === "IF" && c.flush && i && !i.bub && i.discarded === c.t) who += " (descartada no fim do ciclo)";
+    if (k === "IF" && c.nopFor) who = "NOP (por software)";
+    let wc = "who";
+    if (w[1]) wc += " z";
+    let vs = "";
+    if (k === "IF") vs = "<span class='none'>não tem sinais de controle</span>";
+    else if (!i) vs = "<span class='none'>vazio</span>";
+    else {
+      vs = byStg[k].map(s => {
+        const v = i.sig[s];
+        let cl = "";
+        if (/^X+$/.test(v)) cl = " class='x'";
+        return "<span" + cl + ">" + (PSIG_SHOW[s] || s) + "=<b>" + v + "</b></span>";
+      }).join("");
+      if (k === "ID" && c.stall) vs += "<span class='none'>a U.D.C. zera o que segue para o DI/EX</span>";
+    }
+    html += "<div class='psg'><span class='st'>" + nm + "</span><span class='" + wc + "'>" + escapeHtml(who) + "</span><span class='vs'>" + vs + "</span></div>";
+  });
+  html += "<p class='note'>Cada estágio mostra só os sinais que são usados nele, da instrução que está nele. NOP, bolha e instrução descartada: tudo 0.</p>";
+  box.innerHTML = html;
+  const inp = document.getElementById("pescCyc");
+  inp.onchange = () => {
+    let v = parseInt(inp.value, 10);
+    if (isNaN(v)) return;
+    v = Math.min(N, Math.max(1, v));
+    animOff(); S.pcyc = v - 1; renderPipe();
+  };
+}
+function renderPescWhy() {
+  const box = document.getElementById("pescWhy");
+  const items = [];
+  const nopDone = {};
+  PSIM.cycles.forEach(cc => cc.ev.forEach(e => {
+    if (e.k === "nop") {
+      if (nopDone[e.C.uid]) return;
+      nopDone[e.C.uid] = 1;
+      const k = PSIM.cycles.filter(x => x.ev.some(y => y.k === "nop" && y.C === e.C)).length;
+      let q = k + " NOP";
+      if (k > 1) q = k + " NOPs";
+      let t = "<span class='k nop'>" + q + "</span>antes de <b>" + escapeHtml(e.C.n + " " + e.C.name) + "</b>: ";
+      const d = pFirst(e.C, "ID"), x = pFirst(e.C, "EX");
+      if (e.rule === "brdi") {
+        t += "o desvio é otimizado, então o \"=\" compara no D e lê $" + e.reg + " direto do banco. ";
+        if (PIPE.fw) t += "A U.A. fica na execução e não chega no \"=\". ";
+        else t += "Sem U.A., não há outro caminho. ";
+        t += escapeHtml(pRef(e.P)) + " só grava $" + e.reg + " no ER do ciclo " + e.er + ", então o D do " + e.C.n + " tem que cair no ciclo " + e.er + " (o ER escreve na 1ª metade, o D lê na 2ª). Ficou no ciclo " + d + ".";
+      } else if (e.rule === "noua") {
+        t += "sem U.A., $" + e.reg + " só pode ser lido do banco depois que " + escapeHtml(pRef(e.P)) + " grava, no ER do ciclo " + e.er + ". O D do " + e.C.n + " tem que cair no ciclo " + e.er + " (escreve na 1ª metade, lê na 2ª). Ficou no ciclo " + d + ".";
+      } else {
+        t += "lw sem U.D.C.: o dado de $" + e.reg + " só existe no MEM/ER, quando " + escapeHtml(pRef(e.P)) + " está no ER (ciclo " + e.er + "). O EX do " + e.C.n + " tem que cair nesse ciclo para pegar o valor pelo adiantamento 01. Ficou no ciclo " + x + ".";
+      }
+      items.push([cc.t, t]);
+    }
+    if (e.k === "stall") items.push([cc.t, "<span class='k bol'>bolha</span>Ciclo " + cc.t + ": " + escapeHtml(pRef(e.who)) + " usa $" + e.reg + ", que " + escapeHtml(pRef(e.lw)) + " ainda vai ler da memória. A U.D.C. segura o PC e o BI/DI e zera os sinais que seguem: " + e.who.n + " repete o D e a de trás repete o B."]);
+    if (e.k === "branch") {
+      const b = e.b;
+      let g = "nada para descartar.";
+      const gone = e.gone.slice().sort((x, y) => x.n - y.n);
+      if (gone.length) g = "descarta " + gone.map(i => {
+        let z = "B+0+0+0+0";
+        if (i.rows[cc.t] === "ID") z = "B+D+0+0+0";
+        if (i.rows[cc.t] === "EX") z = "B+D+EX+0+0";
+        return i.n + " (" + z + ")";
+      }).join(" e ") + ".";
+      let t = "<span class='k des'>desvio</span>Ciclo " + cc.t + ": <b>" + escapeHtml(b.n + " " + b.name) + "</b> ";
+      if (b.cls === "J") t += "salta no D (DVI = 1, Elimina.BI): " + g;
+      else {
+        t += "ocorre";
+        if (b.forced) t += " (pelo enunciado)";
+        if (e.at === "di") t += " e é decidido no D (otimizado): " + g;
+        else t += " e é decidido no M (não otimizado): " + g;
+      }
+      items.push([cc.t, t]);
+    }
+    if (e.k === "brno") {
+      let t = "<span class='k seg'>segue</span>Ciclo " + cc.t + ": <b>" + escapeHtml(e.b.n + " " + e.b.name) + "</b> não ocorre";
+      if (e.b.forced) t += " (pelo enunciado)";
+      t += ": a predição de não desviar acertou e nada é descartado.";
+      items.push([cc.t, t]);
+    }
+    if (e.k === "fw" && e.used) {
+      let src = "EX/MEM", side = "traço de cima, Rs";
+      if (e.v === "01") src = "MEM/ER";
+      if (e.s === "B") side = "traço de baixo, Rt";
+      items.push([cc.t, "<span class='k f" + e.v + "'>Adianta." + e.s + " = " + e.v + "</span>Ciclo " + cc.t + ": " + escapeHtml(pRef(e.to)) + " pega $" + e.reg + " de " + escapeHtml(pRef(e.from)) + " pelo " + src + " (" + side + ")."]);
+    }
+    if (e.k === "fwlw") items.push([cc.t, "<span class='k des'>valor errado</span>Ciclo " + cc.t + ": " + escapeHtml(pRef(e.to)) + " recebe do EX/MEM o endereço calculado por " + escapeHtml(pRef(e.from)) + ", não o dado. Falta U.D.C. ou 1 NOP (slide 37)."]);
+  }));
+  PSIM.conf.forEach(k => items.push([k.t, "<span class='k des'>valor velho</span>Ciclo " + k.t + ": " + escapeHtml(pRef(k.who)) + " lê $" + k.reg + " antes de " + escapeHtml(pRef(k.p)) + " gravar (ER no ciclo " + k.er + "). Faltam " + k.need + " NOP(s) aqui."]));
+  items.sort((a, b) => a[0] - b[0]);
+  let html = "<h3>Passo a passo do raciocínio</h3>";
+  if (!items.length) html += "<p class='note'>Nenhum conflito, NOP, bolha ou desvio: as instruções entram uma por ciclo.</p>";
+  else html += "<ol>" + items.map(x => "<li>" + x[1] + "</li>").join("") + "</ol>";
+  box.innerHTML = html;
+}
+
 /* ---------- Pipeline: cores, foco, painel do ciclo, setas e lupa do comparador ---------- */
-const PV = { foc: null, all: false, arrows: true };
+const PV = { foc: null, all: false, arrows: true, escIns: window.innerWidth > 900 };
 const PREG = { IF: [0, 203], ID: [225, 593], EX: [615, 923], MEM: [945, 1131], WB: [1153, 1290] };
 function pipeColors() {
   if (!PSIM) return;
@@ -3257,6 +3902,7 @@ function pShort(k, c) {
   const i = c[k], di = PIPE.br === "di";
   if (k === "IF") {
     let t = "nada para buscar";
+    if (c.nopFor) return "nop por software: " + c.nopFor.name + " só entra no ciclo seguinte";
     if (c.IF) {
       t = "busca a instrução no endereço " + c.pc;
       if (c.ifAgain) t = "busca de novo o endereço " + c.pc;
@@ -3266,9 +3912,13 @@ function pShort(k, c) {
     return t;
   }
   if (!i) return "vazio";
-  if (i.bub && i.why === "desvio") return "bolha: a instrução foi descartada, sinais = 0";
+  if (i.bub && i.why === "desvio") return "NOP: a instrução foi descartada, sinais = 0";
   if (i.bub) return "bolha: sinais = 0, não faz nada";
   if (i.cls === "NOP") return "nop: não faz nada";
+  if (i.cls === "J") {
+    if (k === "ID") return "DVI = 1 → PC ← " + i.bt + " e Elimina.BI";
+    return "nada (o j já saltou no DI)";
+  }
   if (k === "ID") {
     if (c.stall) return "parada: usa o $" + c.EX.p.rt + ", que o lw no EX ainda vai ler da memória";
     if (i.cls === "BEQ" && di) {
@@ -3283,13 +3933,14 @@ function pShort(k, c) {
   if (k === "EX") {
     if (i.cls === "BEQ" && di) return "nada útil: o desvio já foi decidido no DI";
     if (i.cls === "R") return "ULA: " + fmtV(i.A) + " " + i.p.sym + " " + fmtV(i.Bf) + " = " + fmtV(i.res);
+    if (i.cls === "I") return "ULA: " + fmtV(i.A) + " " + i.p.sym + " " + fmtV(i.ext) + " = " + fmtV(i.res);
     if (i.cls === "LW" || i.cls === "SW") return "ULA calcula o endereço: " + fmtV(i.A) + " + " + fmtV(i.ext) + " = " + fmtV(i.res);
     return "ULA: " + fmtV(i.A) + " − " + fmtV(i.Bf) + " → Zero = " + i.zero + " · alvo " + i.bt;
   }
   if (k === "MEM") {
     if (i.cls === "LW") return "lê M.D.[" + i.res + "] = " + fmtV(i.memv);
     if (i.cls === "SW") return "grava M.D.[" + i.res + "] ← " + fmtV(i.Bf);
-    if (i.cls === "R") return "não usa a memória, só passa o resultado adiante";
+    if (i.cls === "R" || i.cls === "I") return "não usa a memória, só passa o resultado adiante";
     if (di) return "nada";
     if (i.taken) return "Branch · Zero = 1 → desvia para " + i.bt;
     return "Zero = 0 → não desvia";
@@ -3309,15 +3960,15 @@ function pEvents(k, c) {
   if (k === "ID") {
     if (c.stall) ev.push(["bolha (UDC)", "warn"]);
     if (c.conf.length) ev.push(["lê valor velho", "bad"]);
-    if (di && c.pcsrc && i === c.brI) ev.push(["desvia", "warn"]);
-    if (!di && c.flush && i && !i.bub) ev.push(["descartada", "bad"]);
+    if (c.brAt === "di" && i === c.brI) ev.push(["desvia", "warn"]);
+    if (c.brAt === "mem" && c.flush && i && !i.bub) ev.push(["descartada", "bad"]);
   }
   if (k === "EX" && i && pReal(i)) {
     if (c.ev.some(e => e.k === "fwlw")) ev.push(["valor errado", "bad"]);
     else if (c.ev.some(e => e.k === "fw" && e.used)) ev.push(["adiantamento", "ok"]);
-    if (!di && c.flush && !i.bub) ev.push(["descartada", "bad"]);
+    if (c.brAt === "mem" && c.flush && !i.bub) ev.push(["descartada", "bad"]);
   }
-  if (k === "MEM" && !di && c.pcsrc) ev.push(["desvia", "warn"]);
+  if (k === "MEM" && c.brAt === "mem") ev.push(["desvia", "warn"]);
   return ev;
 }
 function renderPipeNow(c, fw, sg, L) {
@@ -3516,7 +4167,6 @@ LUPA.CMP = { title: "Dentro do comparador (=)", render: (svg, notes, disc) => { 
 lupaBtn(DP, "CMP", 452, 330);
 DP.L.badges.lastChild.setAttribute("data-br", "di");
 
-document.getElementById("pipeHdu").addEventListener("change", e => { PIPE.hdu = e.target.checked; onPipeInput(); });
 document.getElementById("pipeArrowsOn").addEventListener("change", e => { PV.arrows = e.target.checked; pipeArrows(); });
 if (window.ResizeObserver) new ResizeObserver(() => pipeArrows()).observe(document.querySelector(".pchart-box"));
 
@@ -4561,11 +5211,13 @@ document.getElementById("tabMono").onclick = () => setTab("mono");
 document.getElementById("tabMulti").onclick = () => setTab("multi");
 document.getElementById("tabPipe").onclick = () => setTab("pipe");
 ["pipeCode", "pipeRegs", "pipeMem"].forEach(id => document.getElementById(id).addEventListener("input", onPipeInput));
-document.getElementById("pipeFw").addEventListener("change", e => { PIPE.fw = e.target.checked; onPipeInput(); });
-document.querySelectorAll("#pipeBr button").forEach(b => { b.onclick = () => { PIPE.br = b.dataset.br; syncPipeMode(); onPipeInput(); }; });
-syncPipeMode();
+pexLoad(PEX[0]);
 runPipe();
+syncPipeMode();
 renderPipeChips();
+S.pcyc = PEX[0].cyc - 1;
+document.getElementById("pchartDet").addEventListener("toggle", () => pipeArrows());
+if (window.ResizeObserver) new ResizeObserver(() => pescArcs()).observe(document.querySelector(".pesc-box"));
 document.getElementById("asm").addEventListener("input", onAsm);
 ["tM","tR","tA"].forEach(id => document.getElementById(id).addEventListener("input", () => {
   const v = parseFloat(document.getElementById(id).value);
